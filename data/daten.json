@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-29T00:24+02:00",
+ "stand": "2026-11-30T00:31+02:00",
  "quelle": "wa-mediengruppe.de (Tabellendienst der WA Mediengruppe)",
  "markiert": [
   "Rhynern",
@@ -58,16 +58,16 @@
     [
      "SC Freiburg",
      "RB Leipzig",
-     null,
-     null,
-     "offen"
+     2,
+     2,
+     "gespielt"
     ],
     [
      "TSG 1899 Hoffenheim",
      "FC Augsburg",
-     null,
-     null,
-     "offen"
+     0,
+     4,
+     "gespielt"
     ],
     [
      "Borussia Dortmund",
@@ -79,9 +79,9 @@
    ],
    "tabelle": [
     [
-     "1. Borussia Dortmund Borussia Dortmund 10 7 3 0 17 :7 10 24",
-     10,
-     10,
+     "1. Borussia Dortmund Borussia Dortmund 11 7 3 1 18 :9 9 24",
+     11,
+     9,
      24
     ],
     [
@@ -91,22 +91,22 @@
      23
     ],
     [
-     "3. SC Freiburg SC Freiburg 10 7 1 2 21 :10 11 22",
-     10,
+     "3. SC Freiburg SC Freiburg 11 7 2 2 23 :12 11 23",
      11,
+     11,
+     23
+    ],
+    [
+     "4. RB Leipzig RB Leipzig 11 7 1 3 34 :16 18 22",
+     11,
+     18,
      22
     ],
     [
-     "4. RB Leipzig RB Leipzig 10 7 0 3 32 :14 18 21",
-     10,
-     18,
-     21
-    ],
-    [
-     "5. Bayer 04 Leverkusen Bayer 04 Leverkusen 10 6 1 3 24 :17 7 19",
-     10,
-     7,
-     19
+     "5. Bayer 04 Leverkusen Bayer 04 Leverkusen 11 7 1 3 26 :18 8 22",
+     11,
+     8,
+     22
     ],
     [
      "6. SV Werder Bremen SV Werder Bremen 11 5 4 2 24 :18 6 19",
@@ -121,51 +121,51 @@
      16
     ],
     [
-     "8. VfB Stuttgart VfB Stuttgart 11 4 2 5 17 :17 0 14",
+     "8. FC Augsburg FC Augsburg 11 4 3 4 27 :21 6 15",
+     11,
+     6,
+     15
+    ],
+    [
+     "9. VfB Stuttgart VfB Stuttgart 11 4 2 5 17 :17 0 14",
      11,
      0,
      14
     ],
     [
-     "9. 1. FC Köln 1. FC Köln 11 3 4 4 16 :15 1 13",
+     "10. 1. FC Köln 1. FC Köln 11 3 4 4 16 :15 1 13",
      11,
      1,
      13
     ],
     [
-     "10. SC Paderborn SC Paderborn 11 3 4 4 16 :16 0 13",
+     "11. SC Paderborn SC Paderborn 11 3 4 4 16 :16 0 13",
      11,
      0,
      13
     ],
     [
-     "11. 1. FSV Mainz 05 1. FSV Mainz 05 11 4 1 6 21 :23 -2 13",
+     "12. 1. FSV Mainz 05 1. FSV Mainz 05 11 4 1 6 21 :23 -2 13",
      11,
      -2,
      13
     ],
     [
-     "12. SV Elversberg SV Elversberg 11 4 1 6 17 :24 -7 13",
+     "13. SV Elversberg SV Elversberg 11 4 1 6 17 :24 -7 13",
      11,
      -7,
      13
     ],
     [
-     "13. Hamburger SV Hamburger SV 11 4 1 6 10 :24 -14 13",
+     "14. Hamburger SV Hamburger SV 11 4 1 6 10 :24 -14 13",
      11,
      -14,
      13
     ],
     [
-     "14. FC Augsburg FC Augsburg 10 3 3 4 23 :21 2 12",
-     10,
-     2,
-     12
-    ],
-    [
-     "15. TSG 1899 Hoffenheim TSG 1899 Hoffenheim 10 4 0 6 16 :18 -2 12",
-     10,
-     -2,
+     "15. TSG 1899 Hoffenheim TSG 1899 Hoffenheim 11 4 0 7 16 :22 -6 12",
+     11,
+     -6,
      12
     ],
     [
@@ -239,16 +239,16 @@
     [
      "1. FC Magdeburg",
      "FC Energie Cottbus",
-     null,
-     null,
-     "offen"
+     2,
+     1,
+     "gespielt"
     ],
     [
      "Eintr. Braunschweig",
      "VfL Wolfsburg",
-     null,
-     null,
-     "offen"
+     1,
+     1,
+     "gespielt"
     ],
     [
      "SpVgg Greuther Fürth",
@@ -266,22 +266,22 @@
      37
     ],
     [
-     "2. 1. FC Nürnberg 1. FC Nürnberg 13 7 3 3 28 :18 10 24",
+     "2. 1. FC Magdeburg 1. FC Magdeburg 13 8 2 3 29 :16 13 26",
+     13,
+     13,
+     26
+    ],
+    [
+     "3. 1. FC Nürnberg 1. FC Nürnberg 13 7 3 3 28 :18 10 24",
      13,
      10,
      24
     ],
     [
-     "3. 1. FC Magdeburg 1. FC Magdeburg 12 7 2 3 27 :15 12 23",
-     12,
-     12,
-     23
-    ],
-    [
-     "4. VfL Wolfsburg VfL Wolfsburg 12 6 4 2 29 :16 13 22",
-     12,
+     "4. VfL Wolfsburg VfL Wolfsburg 13 6 5 2 30 :17 13 23",
      13,
-     22
+     13,
+     23
     ],
     [
      "5. 1. FC Kaiserslautern 1. FC Kaiserslautern 13 6 4 3 12 :12 0 22",
@@ -296,16 +296,16 @@
      19
     ],
     [
-     "7. SV Hannover 96 SV Hannover 96 13 5 3 5 15 :19 -4 18",
+     "7. Arminia Bielefeld Arminia Bielefeld 13 5 3 5 19 :18 1 18",
      13,
-     -4,
+     1,
      18
     ],
     [
-     "8. Arminia Bielefeld Arminia Bielefeld 12 5 2 5 19 :18 1 17",
-     12,
-     1,
-     17
+     "8. SV Hannover 96 SV Hannover 96 13 5 3 5 15 :19 -4 18",
+     13,
+     -4,
+     18
     ],
     [
      "9. VfL Bochum VfL Bochum 13 5 2 6 13 :15 -2 17",
@@ -314,33 +314,33 @@
      17
     ],
     [
-     "10. FC St. Pauli FC St. Pauli 13 3 6 4 16 :18 -2 15",
+     "10. Eintr. Braunschweig Eintr. Braunschweig 13 4 3 6 19 :20 -1 15",
+     13,
+     -1,
+     15
+    ],
+    [
+     "11. FC St. Pauli FC St. Pauli 13 3 6 4 16 :18 -2 15",
      13,
      -2,
      15
     ],
     [
-     "11. Dynamo Dresden Dynamo Dresden 13 4 3 6 19 :23 -4 15",
+     "12. Dynamo Dresden Dynamo Dresden 13 4 3 6 19 :23 -4 15",
      13,
      -4,
      15
     ],
     [
-     "12. Eintr. Braunschweig Eintr. Braunschweig 12 4 2 6 18 :19 -1 14",
-     12,
-     -1,
-     14
+     "13. SpVgg Greuther Fürth SpVgg Greuther Fürth 13 3 4 6 14 :21 -7 13",
+     13,
+     -7,
+     13
     ],
     [
-     "13. VfL Osnabrück VfL Osnabrück 13 3 3 7 14 :19 -5 12",
+     "14. VfL Osnabrück VfL Osnabrück 13 3 3 7 14 :19 -5 12",
      13,
      -5,
-     12
-    ],
-    [
-     "14. SpVgg Greuther Fürth SpVgg Greuther Fürth 12 3 3 6 14 :21 -7 12",
-     12,
-     -7,
      12
     ],
     [
@@ -362,9 +362,9 @@
      11
     ],
     [
-     "18. FC Energie Cottbus FC Energie Cottbus 12 2 5 5 18 :24 -6 11",
-     12,
-     -6,
+     "18. FC Energie Cottbus FC Energie Cottbus 13 2 5 6 19 :26 -7 11",
+     13,
+     -7,
      11
     ]
    ],
@@ -427,43 +427,43 @@
     [
      "Viktoria Köln",
      "SC Fortuna Köln",
-     null,
-     null,
-     "offen"
+     4,
+     1,
+     "gespielt"
     ],
     [
      "SV Wehen Wiesbaden",
      "SV Meppen",
-     null,
-     null,
-     "offen"
+     1,
+     1,
+     "gespielt"
     ],
     [
      "FC Ingolstadt 04",
      "SSV Jahn Regensburg",
-     0,
+     1,
      1,
      "gespielt"
     ]
    ],
    "tabelle": [
     [
-     "1. MSV Duisburg MSV Duisburg 15 11 2 2 37 :19 18 35",
+     "1. Viktoria Köln Viktoria Köln 15 11 2 2 46 :20 26 35",
+     15,
+     26,
+     35
+    ],
+    [
+     "2. MSV Duisburg MSV Duisburg 15 11 2 2 37 :19 18 35",
      15,
      18,
      35
     ],
     [
-     "2. Rot-Weiss Essen Rot-Weiss Essen 15 10 3 2 26 :13 13 33",
+     "3. Rot-Weiss Essen Rot-Weiss Essen 15 10 3 2 26 :13 13 33",
      15,
      13,
      33
-    ],
-    [
-     "3. Viktoria Köln Viktoria Köln 14 10 2 2 42 :19 23 32",
-     14,
-     23,
-     32
     ],
     [
      "4. TSV Alemannia Aachen TSV Alemannia Aachen 15 8 2 5 23 :19 4 26",
@@ -478,34 +478,34 @@
      23
     ],
     [
-     "6. VfB Stuttgart II VfB Stuttgart II 15 6 4 5 28 :24 4 22",
+     "6. SV Wehen Wiesbaden SV Wehen Wiesbaden 15 6 4 5 28 :20 8 22",
+     15,
+     8,
+     22
+    ],
+    [
+     "7. VfB Stuttgart II VfB Stuttgart II 15 6 4 5 28 :24 4 22",
      15,
      4,
      22
     ],
     [
-     "7. TSG 1899 Hoffenheim II TSG 1899 Hoffenheim II 15 7 1 7 26 :22 4 22",
+     "8. TSG 1899 Hoffenheim II TSG 1899 Hoffenheim II 15 7 1 7 26 :22 4 22",
      15,
      4,
      22
     ],
     [
-     "8. Hansa Rostock Hansa Rostock 15 6 4 5 24 :24 0 22",
+     "9. Hansa Rostock Hansa Rostock 15 6 4 5 24 :24 0 22",
      15,
      0,
      22
     ],
     [
-     "9. SV Wehen Wiesbaden SV Wehen Wiesbaden 14 6 3 5 27 :19 8 21",
-     14,
-     8,
-     21
-    ],
-    [
-     "10. FC Ingolstadt 04 FC Ingolstadt 04 14 6 3 5 19 :24 -5 21",
-     14,
+     "10. FC Ingolstadt 04 FC Ingolstadt 04 15 6 4 5 20 :25 -5 22",
+     15,
      -5,
-     21
+     22
     ],
     [
      "11. Waldhof Mannheim Waldhof Mannheim 15 6 2 7 24 :24 0 20",
@@ -514,28 +514,28 @@
      20
     ],
     [
-     "12. Fortuna Düsseldorf Fortuna Düsseldorf 15 5 4 6 19 :21 -2 19",
+     "12. SV Meppen SV Meppen 15 5 4 6 20 :21 -1 19",
+     15,
+     -1,
+     19
+    ],
+    [
+     "13. Fortuna Düsseldorf Fortuna Düsseldorf 15 5 4 6 19 :21 -2 19",
      15,
      -2,
      19
     ],
     [
-     "13. SV Meppen SV Meppen 14 5 3 6 19 :20 -1 18",
-     14,
-     -1,
-     18
-    ],
-    [
-     "14. Würzburger Kickers Würzburger Kickers 15 5 2 8 21 :29 -8 17",
+     "14. SSV Jahn Regensburg SSV Jahn Regensburg 15 4 5 6 26 :25 1 17",
      15,
-     -8,
+     1,
      17
     ],
     [
-     "15. SSV Jahn Regensburg SSV Jahn Regensburg 14 4 4 6 25 :24 1 16",
-     14,
-     1,
-     16
+     "15. Würzburger Kickers Würzburger Kickers 15 5 2 8 21 :29 -8 17",
+     15,
+     -8,
+     17
     ],
     [
      "16. SC Preußen Münster SC Preußen Münster 15 4 4 7 21 :29 -8 16",
@@ -544,9 +544,9 @@
      16
     ],
     [
-     "17. SC Fortuna Köln SC Fortuna Köln 14 3 4 7 12 :17 -5 13",
-     14,
-     -5,
+     "17. SC Fortuna Köln SC Fortuna Köln 15 3 4 8 13 :21 -8 13",
+     15,
+     -8,
      13
     ],
     [
@@ -634,8 +634,8 @@
     [
      "SC Paderborn II",
      "FC Schalke 04 II",
-     2,
-     2,
+     5,
+     1,
      "gespielt"
     ]
    ],
@@ -671,45 +671,45 @@
      32
     ],
     [
-     "6. 1. FC Köln II 1. FC Köln II 17 6 6 5 33 :30 3 24",
+     "6. SC Paderborn II SC Paderborn II 18 6 6 6 34 :31 3 24",
+     18,
+     3,
+     24
+    ],
+    [
+     "7. 1. FC Köln II 1. FC Köln II 17 6 6 5 33 :30 3 24",
      17,
      3,
      24
     ],
     [
-     "6. Bonner SC Bonner SC 17 6 6 5 33 :30 3 24",
+     "7. Bonner SC Bonner SC 17 6 6 5 33 :30 3 24",
      17,
      3,
      24
     ],
     [
-     "8. SV Westfalia Rhynern SV Westfalia Rhynern 18 6 5 7 28 :32 -4 23",
+     "9. SV Westfalia Rhynern SV Westfalia Rhynern 18 6 5 7 28 :32 -4 23",
      18,
      -4,
      23
     ],
     [
-     "9. VfB 03 Hilden VfB 03 Hilden 17 6 5 6 22 :29 -7 23",
+     "10. VfB 03 Hilden VfB 03 Hilden 17 6 5 6 22 :29 -7 23",
      17,
      -7,
      23
     ],
     [
-     "10. 1. FC Bocholt 1. FC Bocholt 17 5 7 5 36 :38 -2 22",
+     "11. 1. FC Bocholt 1. FC Bocholt 17 5 7 5 36 :38 -2 22",
      17,
      -2,
      22
     ],
     [
-     "11. SC Paderborn II SC Paderborn II 17 5 6 6 29 :30 -1 21",
-     17,
-     -1,
-     21
-    ],
-    [
-     "12. FC Schalke 04 II FC Schalke 04 II 17 6 2 9 30 :38 -8 20",
-     17,
-     -8,
+     "12. FC Schalke 04 II FC Schalke 04 II 18 6 2 10 31 :43 -12 20",
+     18,
+     -12,
      20
     ],
     [
@@ -761,7 +761,7 @@
      "TSG Sprockhövel",
      null,
      null,
-     "offen"
+     "abgesagt"
     ],
     [
      "Victoria Clarholz",
@@ -787,9 +787,9 @@
     [
      "SC Preußen Münster II",
      "SpVgg Horsthausen",
-     null,
-     null,
-     "offen"
+     0,
+     3,
+     "gespielt"
     ],
     [
      "SpVgg Erkenschwick",
@@ -801,9 +801,9 @@
     [
      "1. FC Gievenbeck",
      "SV Schermbeck 1912",
-     null,
-     null,
-     "offen"
+     5,
+     2,
+     "gespielt"
     ],
     [
      "TuS Ennepetal",
@@ -815,17 +815,17 @@
     [
      "SC Verl II",
      "TuS Hiltrup",
-     2,
-     0,
+     3,
+     3,
      "gespielt"
     ]
    ],
    "tabelle": [
     [
-     "1. 1. FC Gievenbeck 1. FC Gievenbeck 14 10 2 2 36 :17 19 32",
-     14,
-     19,
-     32
+     "1. 1. FC Gievenbeck 1. FC Gievenbeck 15 11 2 2 41 :19 22 35",
+     15,
+     22,
+     35
     ],
     [
      "2. SC RW Maaslingen SC RW Maaslingen 14 9 1 4 28 :18 10 28",
@@ -852,9 +852,9 @@
      24
     ],
     [
-     "6. SC Preußen Münster II SC Preußen Münster II 14 6 4 4 23 :19 4 22",
-     14,
-     4,
+     "6. SC Preußen Münster II SC Preußen Münster II 15 6 4 5 23 :22 1 22",
+     15,
+     1,
      22
     ],
     [
@@ -888,33 +888,33 @@
      20
     ],
     [
-     "12. SC Verl II SC Verl II 14 5 2 7 26 :24 2 17",
-     14,
+     "12. SC Verl II SC Verl II 15 5 3 7 29 :27 2 18",
+     15,
      2,
+     18
+    ],
+    [
+     "13. TuS Hiltrup TuS Hiltrup 15 5 2 8 18 :29 -11 17",
+     15,
+     -11,
      17
     ],
     [
-     "13. TuS Hiltrup TuS Hiltrup 14 5 1 8 15 :26 -11 16",
-     14,
-     -11,
+     "14. SpVgg Horsthausen SpVgg Horsthausen 15 5 1 9 27 :40 -13 16",
+     15,
+     -13,
      16
     ],
     [
-     "14. TuS Ennepetal TuS Ennepetal 14 3 5 6 17 :29 -12 14",
+     "15. TuS Ennepetal TuS Ennepetal 14 3 5 6 17 :29 -12 14",
      14,
      -12,
      14
     ],
     [
-     "15. DJK TuS Hordel DJK TuS Hordel 14 2 7 5 19 :26 -7 13",
+     "16. DJK TuS Hordel DJK TuS Hordel 14 2 7 5 19 :26 -7 13",
      14,
      -7,
-     13
-    ],
-    [
-     "16. SpVgg Horsthausen SpVgg Horsthausen 14 4 1 9 24 :40 -16 13",
-     14,
-     -16,
      13
     ],
     [
@@ -924,9 +924,9 @@
      9
     ],
     [
-     "18. SV Schermbeck 1912 SV Schermbeck 1912 14 1 2 11 14 :31 -17 5",
-     14,
-     -17,
+     "18. SV Schermbeck 1912 SV Schermbeck 1912 15 1 2 12 16 :36 -20 5",
+     15,
+     -20,
      5
     ]
    ],
@@ -940,9 +940,9 @@
     [
      "SF Ostinghausen",
      "Rot Weiss Ahlen",
-     null,
-     null,
-     "offen"
+     1,
+     2,
+     "gespielt"
     ],
     [
      "SuS Bad Westernkotten",
@@ -961,16 +961,16 @@
     [
      "SC Herford",
      "FC Kaunitz",
-     null,
-     null,
-     "offen"
+     1,
+     1,
+     "gespielt"
     ],
     [
      "SC Peckeloh",
      "VfL Theesen",
-     null,
-     null,
-     "offen"
+     3,
+     0,
+     "gespielt"
     ],
     [
      "SV Eintracht Ahaus",
@@ -996,10 +996,10 @@
    ],
    "tabelle": [
     [
-     "1. SC Peckeloh SC Peckeloh 15 11 4 0 40 :10 30 37",
-     15,
-     30,
-     37
+     "1. SC Peckeloh SC Peckeloh 16 12 4 0 43 :10 33 40",
+     16,
+     33,
+     40
     ],
     [
      "2. FSC Rheda FSC Rheda 15 10 1 4 33 :20 13 31",
@@ -1014,16 +1014,16 @@
      30
     ],
     [
-     "4. SV Eintracht Ahaus SV Eintracht Ahaus 14 9 1 4 29 :23 6 28",
+     "4. Rot Weiss Ahlen Rot Weiss Ahlen 15 9 2 4 38 :20 18 29",
+     15,
+     18,
+     29
+    ],
+    [
+     "5. SV Eintracht Ahaus SV Eintracht Ahaus 14 9 1 4 29 :23 6 28",
      14,
      6,
      28
-    ],
-    [
-     "5. Rot Weiss Ahlen Rot Weiss Ahlen 14 8 2 4 36 :19 17 26",
-     14,
-     17,
-     26
     ],
     [
      "6. Lüner SV Lüner SV 14 7 2 5 36 :32 4 23",
@@ -1032,15 +1032,15 @@
      23
     ],
     [
-     "7. VfL Theesen VfL Theesen 15 6 4 5 32 :26 6 22",
-     15,
-     6,
+     "7. VfL Theesen VfL Theesen 16 6 4 6 32 :29 3 22",
+     16,
+     3,
      22
     ],
     [
-     "8. SF Ostinghausen SF Ostinghausen 14 6 3 5 37 :30 7 21",
-     14,
-     7,
+     "8. SF Ostinghausen SF Ostinghausen 15 6 3 6 38 :32 6 21",
+     15,
+     6,
      21
     ],
     [
@@ -1062,10 +1062,10 @@
      17
     ],
     [
-     "12. SC Herford SC Herford 15 4 2 9 26 :34 -8 14",
-     15,
+     "12. SC Herford SC Herford 16 4 3 9 27 :35 -8 15",
+     16,
      -8,
-     14
+     15
     ],
     [
      "13. FC RW Kirchlengern FC RW Kirchlengern 14 4 2 8 23 :39 -16 14",
@@ -1086,10 +1086,10 @@
      12
     ],
     [
-     "16. FC Kaunitz FC Kaunitz 15 1 0 14 13 :54 -41 3",
-     15,
+     "16. FC Kaunitz FC Kaunitz 16 1 1 14 14 :55 -41 4",
+     16,
      -41,
-     3
+     4
     ]
    ],
    "fehler": null
@@ -1109,23 +1109,23 @@
     [
      "Westfalia Gemen",
      "SpVg Emsdetten 05",
-     null,
-     null,
-     "offen"
+     7,
+     1,
+     "gespielt"
     ],
     [
      "SuS Stadtlohn",
      "SV Rot-Weiß Deuten",
-     null,
-     null,
-     "offen"
+     1,
+     5,
+     "gespielt"
     ],
     [
      "TSV Raesfeld",
      "SV Burgsteinfurt",
-     null,
-     null,
-     "offen"
+     2,
+     0,
+     "gespielt"
     ],
     [
      "SVE Heessen",
@@ -1137,9 +1137,9 @@
     [
      "SV SW Lembeck",
      "Werner SC",
-     null,
-     null,
-     "offen"
+     0,
+     6,
+     "gespielt"
     ],
     [
      "SC Münster 08",
@@ -1151,10 +1151,10 @@
    ],
    "tabelle": [
     [
-     "1. SV Rot-Weiß Deuten SV Rot-Weiß Deuten 14 11 2 1 36 :14 22 35",
-     14,
-     22,
-     35
+     "1. SV Rot-Weiß Deuten SV Rot-Weiß Deuten 15 12 2 1 41 :15 26 38",
+     15,
+     26,
+     38
     ],
     [
      "2. SV Dorsten-Hardt SV Dorsten-Hardt 13 10 0 3 37 :19 18 30",
@@ -1169,15 +1169,15 @@
      26
     ],
     [
-     "4. SpVg Emsdetten 05 SpVg Emsdetten 05 15 7 5 3 33 :19 14 26",
-     15,
-     14,
+     "4. SpVg Emsdetten 05 SpVg Emsdetten 05 16 7 5 4 34 :26 8 26",
+     16,
+     8,
      26
     ],
     [
-     "5. SV Burgsteinfurt SV Burgsteinfurt 14 7 4 3 33 :22 11 25",
-     14,
-     11,
+     "5. SV Burgsteinfurt SV Burgsteinfurt 15 7 4 4 33 :24 9 25",
+     15,
+     9,
      25
     ],
     [
@@ -1187,15 +1187,15 @@
      25
     ],
     [
-     "7. ASK Ahlen ASK Ahlen 13 5 4 4 33 :23 10 19",
-     13,
-     10,
-     19
+     "7. TSV Raesfeld TSV Raesfeld 15 6 4 5 28 :31 -3 22",
+     15,
+     -3,
+     22
     ],
     [
-     "8. TSV Raesfeld TSV Raesfeld 14 5 4 5 26 :31 -5 19",
-     14,
-     -5,
+     "8. ASK Ahlen ASK Ahlen 13 5 4 4 33 :23 10 19",
+     13,
+     10,
      19
     ],
     [
@@ -1223,33 +1223,33 @@
      14
     ],
     [
-     "13. Ibbenbürener Spvg. Ibbenbürener Spvg. 13 3 4 6 22 :32 -10 13",
+     "13. Werner SC Werner SC 14 3 4 7 30 :35 -5 13",
+     14,
+     -5,
+     13
+    ],
+    [
+     "14. Ibbenbürener Spvg. Ibbenbürener Spvg. 13 3 4 6 22 :32 -10 13",
      13,
      -10,
      13
     ],
     [
-     "14. SuS Stadtlohn SuS Stadtlohn 13 3 2 8 19 :30 -11 11",
-     13,
-     -11,
+     "15. SuS Stadtlohn SuS Stadtlohn 14 3 2 9 20 :35 -15 11",
+     14,
+     -15,
      11
     ],
     [
-     "15. Werner SC Werner SC 13 2 4 7 24 :35 -11 10",
-     13,
-     -11,
-     10
+     "16. Westfalia Gemen Westfalia Gemen 14 3 2 9 24 :43 -19 11",
+     14,
+     -19,
+     11
     ],
     [
-     "16. Westfalia Gemen Westfalia Gemen 13 2 2 9 17 :42 -25 8",
-     13,
-     -25,
-     8
-    ],
-    [
-     "17. SV SW Lembeck SV SW Lembeck 13 1 2 10 10 :33 -23 5",
-     13,
-     -23,
+     "17. SV SW Lembeck SV SW Lembeck 14 1 2 11 10 :39 -29 5",
+     14,
+     -29,
      5
     ]
    ],
@@ -1270,58 +1270,58 @@
     [
      "Spielverein Westfalia Soest II",
      "SG Sendenhorst",
-     null,
-     null,
-     "offen"
+     4,
+     2,
+     "gespielt"
     ],
     [
      "TuS Viktoria Rietberg",
      "RW Westönnen",
-     null,
-     null,
-     "offen"
+     5,
+     2,
+     "gespielt"
     ],
     [
      "DJK Vorwärts Ahlen",
      "SC Roland 1962",
-     null,
-     null,
-     "offen"
+     2,
+     1,
+     "gespielt"
     ],
     [
      "SV Hilbeck",
      "BV Bad Sassendorf",
-     null,
-     null,
-     "offen"
+     3,
+     3,
+     "gespielt"
     ],
     [
      "TuS SG Oestinghausen",
      "SV Herbern",
-     null,
-     null,
-     "offen"
+     3,
+     0,
+     "gespielt"
     ],
     [
      "SpVg Beckum",
      "TuS 46/68 Uentrop",
-     0,
-     4,
+     5,
+     1,
      "gespielt"
     ]
    ],
    "tabelle": [
     [
-     "1. SpVg Beckum SpVg Beckum 14 12 1 1 45 :13 32 37",
-     14,
-     32,
-     37
+     "1. SpVg Beckum SpVg Beckum 15 13 1 1 50 :14 36 40",
+     15,
+     36,
+     40
     ],
     [
-     "2. TuS Viktoria Rietberg TuS Viktoria Rietberg 13 11 2 0 47 :13 34 35",
-     13,
-     34,
-     35
+     "2. TuS Viktoria Rietberg TuS Viktoria Rietberg 14 12 2 0 52 :15 37 38",
+     14,
+     37,
+     38
     ],
     [
      "3. TUS Freckenhorst TUS Freckenhorst 14 10 1 3 39 :12 27 31",
@@ -1330,16 +1330,16 @@
      31
     ],
     [
-     "4. RW Westönnen RW Westönnen 14 9 3 2 37 :19 18 30",
-     14,
-     18,
+     "4. TuS SG Oestinghausen TuS SG Oestinghausen 15 10 0 5 45 :24 21 30",
+     15,
+     21,
      30
     ],
     [
-     "5. TuS SG Oestinghausen TuS SG Oestinghausen 14 9 0 5 42 :24 18 27",
-     14,
-     18,
-     27
+     "5. RW Westönnen RW Westönnen 15 9 3 3 39 :24 15 30",
+     15,
+     15,
+     30
     ],
     [
      "6. SpVgg Oelde SpVgg Oelde 14 8 2 4 40 :22 18 26",
@@ -1348,40 +1348,40 @@
      26
     ],
     [
-     "7. SC Roland 1962 SC Roland 1962 14 7 1 6 25 :30 -5 22",
-     14,
-     -5,
+     "7. SC Roland 1962 SC Roland 1962 15 7 1 7 26 :32 -6 22",
+     15,
+     -6,
      22
     ],
     [
-     "8. SG Sendenhorst SG Sendenhorst 14 6 1 7 25 :34 -9 19",
-     14,
-     -9,
+     "8. DJK Vorwärts Ahlen DJK Vorwärts Ahlen 15 5 4 6 26 :29 -3 19",
+     15,
+     -3,
      19
     ],
     [
-     "9. Warendorfer SU Warendorfer SU 14 5 3 6 25 :30 -5 18",
+     "9. SG Sendenhorst SG Sendenhorst 15 6 1 8 27 :38 -11 19",
+     15,
+     -11,
+     19
+    ],
+    [
+     "10. Warendorfer SU Warendorfer SU 14 5 3 6 25 :30 -5 18",
      14,
      -5,
      18
     ],
     [
-     "10. DJK Vorwärts Ahlen DJK Vorwärts Ahlen 14 4 4 6 24 :28 -4 16",
-     14,
-     -4,
-     16
-    ],
-    [
-     "11. SV Herbern SV Herbern 14 4 2 8 23 :31 -8 14",
-     14,
-     -8,
+     "11. SV Herbern SV Herbern 15 4 2 9 23 :34 -11 14",
+     15,
+     -11,
      14
     ],
     [
-     "12. BV Bad Sassendorf BV Bad Sassendorf 14 4 1 9 21 :46 -25 13",
-     14,
+     "12. BV Bad Sassendorf BV Bad Sassendorf 15 4 2 9 24 :49 -25 14",
+     15,
      -25,
-     13
+     14
     ],
     [
      "13. SuS Bad Westernkotten II SuS Bad Westernkotten II 14 3 1 10 17 :37 -20 10",
@@ -1390,22 +1390,22 @@
      10
     ],
     [
-     "14. SV Hilbeck SV Hilbeck 14 2 2 10 17 :37 -20 8",
-     14,
+     "14. SV Hilbeck SV Hilbeck 15 2 3 10 20 :40 -20 9",
+     15,
      -20,
-     8
+     9
     ],
     [
-     "15. TuS 46/68 Uentrop TuS 46/68 Uentrop 13 2 1 10 21 :44 -23 7",
-     13,
-     -23,
-     7
+     "15. Spielverein Westfalia Soest II Spielverein Westfalia Soest II 15 2 3 10 15 :41 -26 9",
+     15,
+     -26,
+     9
     ],
     [
-     "16. Spielverein Westfalia Soest II Spielverein Westfalia Soest II 14 1 3 10 11 :39 -28 6",
+     "16. TuS 46/68 Uentrop TuS 46/68 Uentrop 14 2 1 11 22 :49 -27 7",
      14,
-     -28,
-     6
+     -27,
+     7
     ]
    ],
    "fehler": null
@@ -1427,7 +1427,7 @@
      "TuS Wiescherhöfen II",
      null,
      null,
-     "offen"
+     "abgesagt"
     ],
     [
      "SVE Heessen II",
@@ -1439,9 +1439,9 @@
     [
      "Türk. SC Hamm",
      "Hammer SpVg II",
-     null,
-     null,
-     "offen"
+     7,
+     0,
+     "gespielt"
     ],
     [
      "SC Pelkum",
@@ -1460,8 +1460,8 @@
     [
      "Eintracht Werne",
      "VfL Mark",
+     1,
      6,
-     2,
      "gespielt"
     ]
    ],
@@ -1473,27 +1473,27 @@
      32
     ],
     [
-     "2. Hammer SportClub Hammer SportClub 13 10 1 2 50 :21 29 31",
+     "2. Türk. SC Hamm Türk. SC Hamm 14 10 2 2 53 :26 27 32",
+     14,
+     27,
+     32
+    ],
+    [
+     "3. Hammer SportClub Hammer SportClub 13 10 1 2 50 :21 29 31",
      13,
      29,
      31
     ],
     [
-     "3. Türk. SC Hamm Türk. SC Hamm 13 9 2 2 46 :26 20 29",
-     13,
-     20,
+     "4. VfL Mark VfL Mark 14 9 2 3 45 :21 24 29",
+     14,
+     24,
      29
     ],
     [
-     "4. Eintracht Werne Eintracht Werne 13 8 2 3 56 :31 25 26",
-     13,
-     25,
-     26
-    ],
-    [
-     "5. VfL Mark VfL Mark 13 8 2 3 39 :20 19 26",
-     13,
-     19,
+     "5. Eintracht Werne Eintracht Werne 14 8 2 4 57 :37 20 26",
+     14,
+     20,
      26
     ],
     [
@@ -1551,9 +1551,9 @@
      4
     ],
     [
-     "15. Hammer SpVg II Hammer SpVg II 13 0 2 11 16 :56 -40 2",
-     13,
-     -40,
+     "15. Hammer SpVg II Hammer SpVg II 14 0 2 12 16 :63 -47 2",
+     14,
+     -47,
      2
     ],
     [
