@@ -1,5 +1,5 @@
 {
- "stand": "2026-11-30T00:31+02:00",
+ "stand": "2026-12-01T08:32+02:00",
  "quelle": "wa-mediengruppe.de (Tabellendienst der WA Mediengruppe)",
  "markiert": [
   "Rhynern",
@@ -11,67 +11,67 @@
   {
    "liga": "Bundesliga",
    "url": "https://wa-mediengruppe.de/tabellen-wa/fussball/maenner-regionale_top_ligen/bundesliga.html",
-   "zeitraum": "27. November 2026",
+   "zeitraum": "04. December 2026 bis 05. December 2026",
    "spiele": [
     [
-     "SV Werder Bremen",
-     "Bor. Mönchengladbach",
-     3,
-     3,
-     "gespielt"
-    ],
-    [
-     "1. FSV Mainz 05",
-     "1. FC Union Berlin",
-     2,
-     1,
-     "gespielt"
-    ],
-    [
-     "Hamburger SV",
      "FC Bayern München",
-     0,
-     0,
-     "gespielt"
-    ],
-    [
-     "1. FC Köln",
-     "SV Elversberg",
-     5,
-     0,
-     "gespielt"
-    ],
-    [
      "SC Paderborn",
-     "FC Schalke 04",
-     8,
-     1,
-     "gespielt"
+     null,
+     null,
+     "offen"
     ],
     [
-     "VfB Stuttgart",
-     "Eintracht Frankfurt",
-     2,
-     2,
-     "gespielt"
+     "RB Leipzig",
+     "1. FSV Mainz 05",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "Bayer 04 Leverkusen",
+     "Bor. Mönchengladbach",
+     null,
+     null,
+     "offen"
     ],
     [
      "SC Freiburg",
-     "RB Leipzig",
-     2,
-     2,
-     "gespielt"
-    ],
-    [
      "TSG 1899 Hoffenheim",
-     "FC Augsburg",
-     0,
-     4,
-     "gespielt"
+     null,
+     null,
+     "offen"
     ],
     [
+     "FC Augsburg",
+     "1. FC Köln",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "1. FC Union Berlin",
+     "Hamburger SV",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "Eintracht Frankfurt",
+     "SV Werder Bremen",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "FC Schalke 04",
      "Borussia Dortmund",
-     "Bayer 04 Leverkusen",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "SV Elversberg",
+     "VfB Stuttgart",
      1,
      2,
      "gespielt"
@@ -192,67 +192,67 @@
   {
    "liga": "2. Bundesliga",
    "url": "https://wa-mediengruppe.de/tabellen-wa/fussball/maenner-regionale_top_ligen/2__bundesliga.html",
-   "zeitraum": "27. November 2026",
+   "zeitraum": "04. December 2026",
    "spiele": [
     [
-     "1. FC Heidenheim",
-     "1. FC Nürnberg",
-     3,
-     1,
-     "gespielt"
-    ],
-    [
-     "VfL Bochum",
-     "SV Darmstadt 98",
-     2,
-     0,
-     "gespielt"
-    ],
-    [
-     "Hertha BSC Berlin",
-     "Karlsruher SC",
-     4,
-     0,
-     "gespielt"
-    ],
-    [
-     "Dynamo Dresden",
-     "FC St. Pauli",
-     2,
-     1,
-     "gespielt"
-    ],
-    [
-     "KSV Holstein Kiel",
-     "1. FC Kaiserslautern",
-     3,
-     0,
-     "gespielt"
-    ],
-    [
-     "VfL Osnabrück",
-     "SV Hannover 96",
-     0,
-     1,
-     "gespielt"
-    ],
-    [
-     "1. FC Magdeburg",
-     "FC Energie Cottbus",
-     2,
-     1,
-     "gespielt"
-    ],
-    [
-     "Eintr. Braunschweig",
-     "VfL Wolfsburg",
-     1,
-     1,
-     "gespielt"
-    ],
-    [
-     "SpVgg Greuther Fürth",
      "Arminia Bielefeld",
+     "Dynamo Dresden",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "FC Energie Cottbus",
+     "VfL Osnabrück",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "1. FC Kaiserslautern",
+     "SpVgg Greuther Fürth",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "1. FC Nürnberg",
+     "VfL Bochum",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "Karlsruher SC",
+     "KSV Holstein Kiel",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "SV Hannover 96",
+     "Hertha BSC Berlin",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "VfL Wolfsburg",
+     "1. FC Magdeburg",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "FC St. Pauli",
+     "1. FC Heidenheim",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "SV Darmstadt 98",
+     "Eintr. Braunschweig",
      0,
      0,
      "gespielt"
@@ -373,75 +373,75 @@
   {
    "liga": "3. Liga",
    "url": "https://wa-mediengruppe.de/tabellen-wa/fussball/maenner-regionale_top_ligen/3__liga.html",
-   "zeitraum": "27. November 2026",
+   "zeitraum": "04. December 2026 bis 05. December 2026",
    "spiele": [
     [
+     "MSV Duisburg",
+     "Waldhof Mannheim",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "SC Verl von 1924",
+     "FC Ingolstadt 04",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "VfB Stuttgart II",
+     "SG Großaspach",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "SC Fortuna Köln",
      "Hansa Rostock",
-     "TSV Havelse",
-     2,
-     0,
-     "gespielt"
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "SV Meppen",
+     "Rot-Weiss Essen",
+     null,
+     null,
+     "offen"
     ],
     [
      "Würzburger Kickers",
-     "Fortuna Düsseldorf",
-     3,
-     2,
-     "gespielt"
-    ],
-    [
-     "SC Preußen Münster",
-     "SC Verl von 1924",
-     0,
-     0,
-     "gespielt"
-    ],
-    [
-     "Rot-Weiss Essen",
-     "TSG 1899 Hoffenheim II",
-     2,
-     0,
-     "gespielt"
-    ],
-    [
-     "Waldhof Mannheim",
-     "VfB Stuttgart II",
-     1,
-     1,
-     "gespielt"
-    ],
-    [
-     "1. FC Saarbrücken",
-     "TSV Alemannia Aachen",
-     0,
-     1,
-     "gespielt"
-    ],
-    [
-     "SG Großaspach",
-     "MSV Duisburg",
-     1,
-     2,
-     "gespielt"
-    ],
-    [
      "Viktoria Köln",
-     "SC Fortuna Köln",
-     4,
-     1,
-     "gespielt"
+     null,
+     null,
+     "offen"
     ],
     [
+     "Fortuna Düsseldorf",
      "SV Wehen Wiesbaden",
-     "SV Meppen",
-     1,
-     1,
-     "gespielt"
+     null,
+     null,
+     "offen"
     ],
     [
-     "FC Ingolstadt 04",
      "SSV Jahn Regensburg",
-     1,
+     "SC Preußen Münster",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "TSG 1899 Hoffenheim II",
+     "1. FC Saarbrücken",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "TSV Alemannia Aachen",
+     "TSV Havelse",
+     0,
      1,
      "gespielt"
     ]
@@ -573,69 +573,69 @@
   {
    "liga": "Regionalliga West",
    "url": "https://wa-mediengruppe.de/tabellen-wa/fussball/maenner-regionale_top_ligen/regionalliga_west.html",
-   "zeitraum": "28. November 2026",
+   "zeitraum": "04. December 2026",
    "spiele": [
     [
-     "Rot-Weiß Oberhausen",
      "Bonner SC",
-     4,
-     2,
-     "gespielt"
-    ],
-    [
-     "1. FC Bocholt",
-     "VfB 03 Hilden",
-     null,
-     null,
-     "abgesagt"
-    ],
-    [
-     "Sportfreunde Siegen",
-     "SV Westfalia Rhynern",
-     2,
-     1,
-     "gespielt"
-    ],
-    [
-     "SG Wattenscheid 09",
-     "SV Bergisch Gladbach 09",
-     null,
-     null,
-     "abgesagt"
-    ],
-    [
-     "SC Wiedenbrück",
-     "1. FC Köln II",
-     null,
-     null,
-     "abgesagt"
-    ],
-    [
-     "Bor. Dortmund II",
-     "VfL Bochum II",
-     2,
-     1,
-     "gespielt"
-    ],
-    [
-     "FC Gütersloh",
-     "VfL Sportfreunde Lotte",
-     null,
-     null,
-     "abgesagt"
-    ],
-    [
      "SV Rödinghausen",
-     "Bor. Mönchengladbach II",
      null,
      null,
-     "abgesagt"
+     "offen"
     ],
     [
-     "SC Paderborn II",
+     "SV Westfalia Rhynern",
+     "SG Wattenscheid 09",
+     null,
+     null,
+     "offen"
+    ],
+    [
      "FC Schalke 04 II",
-     5,
-     1,
+     "1. FC Bocholt",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "VfL Bochum II",
+     "FC Gütersloh",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "1. FC Köln II",
+     "Bor. Dortmund II",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "SV Bergisch Gladbach 09",
+     "SC Wiedenbrück",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "VfB 03 Hilden",
+     "Sportfreunde Siegen",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "Bor. Mönchengladbach II",
+     "SC Paderborn II",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "VfL Sportfreunde Lotte",
+     "Rot-Weiß Oberhausen",
+     2,
+     2,
      "gespielt"
     ]
    ],
@@ -754,69 +754,69 @@
   {
    "liga": "Oberliga Westfalen",
    "url": "https://wa-mediengruppe.de/tabellen-wa/fussball/maenner-regionale_top_ligen/oberliga_westfalen.html",
-   "zeitraum": "29. November 2026",
+   "zeitraum": "04. December 2026 bis 05. December 2026",
    "spiele": [
     [
-     "SC Westfalia Kinderhaus",
-     "TSG Sprockhövel",
+     "ASC 09 Dortmund",
+     "SC Verl II",
      null,
      null,
-     "abgesagt"
+     "offen"
     ],
     [
-     "Victoria Clarholz",
      "SpVgg Vreden",
+     "DSC Arminia Bielefeld II",
      null,
      null,
-     "abgesagt"
+     "offen"
+    ],
+    [
+     "SV Schermbeck 1912",
+     "SpVgg Erkenschwick",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "TSG Sprockhövel",
+     "SC Preußen Münster II",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "SV Lippstadt",
+     "1. FC Gievenbeck",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "FC Eintracht Rheine",
+     "SC Westfalia Kinderhaus",
+     null,
+     null,
+     "offen"
     ],
     [
      "SC RW Maaslingen",
-     "DJK TuS Hordel",
-     null,
-     null,
-     "abgesagt"
-    ],
-    [
-     "DSC Arminia Bielefeld II",
-     "ASC 09 Dortmund",
-     null,
-     null,
-     "abgesagt"
-    ],
-    [
-     "SC Preußen Münster II",
-     "SpVgg Horsthausen",
-     0,
-     3,
-     "gespielt"
-    ],
-    [
-     "SpVgg Erkenschwick",
-     "FC Eintracht Rheine",
-     null,
-     null,
-     "abgesagt"
-    ],
-    [
-     "1. FC Gievenbeck",
-     "SV Schermbeck 1912",
-     5,
-     2,
-     "gespielt"
-    ],
-    [
-     "TuS Ennepetal",
-     "SV Lippstadt",
-     null,
-     null,
-     "abgesagt"
-    ],
-    [
-     "SC Verl II",
      "TuS Hiltrup",
-     3,
-     3,
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "SpVgg Horsthausen",
+     "Victoria Clarholz",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "DJK TuS Hordel",
+     "TuS Ennepetal",
+     2,
+     0,
      "gespielt"
     ]
    ],
@@ -935,63 +935,42 @@
   {
    "liga": "Westfalenliga Staffel 1",
    "url": "https://wa-mediengruppe.de/tabellen-wa/fussball/maenner-regionale_top_ligen/westfalenliga_1.html",
-   "zeitraum": "29. November 2026",
+   "zeitraum": "04. December 2026 bis 05. December 2026",
    "spiele": [
     [
-     "SF Ostinghausen",
-     "Rot Weiss Ahlen",
-     1,
-     2,
-     "gespielt"
-    ],
-    [
-     "SuS Bad Westernkotten",
-     "SV Rödinghausen II",
-     null,
-     null,
-     "abgesagt"
-    ],
-    [
+     "SV Mesum",
      "SuS Neuenkirchen",
-     "FSC Rheda",
      null,
      null,
-     "abgesagt"
+     "offen"
     ],
     [
-     "SC Herford",
-     "FC Kaunitz",
-     1,
-     1,
-     "gespielt"
-    ],
-    [
-     "SC Peckeloh",
-     "VfL Theesen",
-     3,
-     0,
-     "gespielt"
-    ],
-    [
-     "SV Eintracht Ahaus",
-     "FC RW Kirchlengern",
-     null,
-     null,
-     "abgesagt"
-    ],
-    [
-     "Lüner SV",
+     "SF Ostinghausen",
      "Grün-Weiß Nottuln",
      null,
      null,
-     "abgesagt"
+     "offen"
     ],
     [
+     "Lüner SV",
      "FC Nordkirchen",
-     "SV Mesum",
      null,
      null,
-     "abgesagt"
+     "offen"
+    ],
+    [
+     "SuS Bad Westernkotten",
+     "FC RW Kirchlengern",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "SV Eintracht Ahaus",
+     "Rot Weiss Ahlen",
+     2,
+     4,
+     "gespielt"
     ]
    ],
    "tabelle": [
@@ -1097,56 +1076,21 @@
   {
    "liga": "Landesliga Staffel 4",
    "url": "https://wa-mediengruppe.de/tabellen-wa/fussball/maenner-regionale_top_ligen/landesliga_4_westfalen.html",
-   "zeitraum": "29. November 2026",
+   "zeitraum": "01. December 2026 bis 02. December 2026",
    "spiele": [
     [
-     "SC Altenrheine",
-     "ASK Ahlen",
+     "Hammer SpVg",
+     "VfL Senden",
      null,
      null,
-     "abgesagt"
-    ],
-    [
-     "Westfalia Gemen",
-     "SpVg Emsdetten 05",
-     7,
-     1,
-     "gespielt"
+     "offen"
     ],
     [
      "SuS Stadtlohn",
-     "SV Rot-Weiß Deuten",
-     1,
-     5,
-     "gespielt"
-    ],
-    [
-     "TSV Raesfeld",
-     "SV Burgsteinfurt",
-     2,
-     0,
-     "gespielt"
-    ],
-    [
-     "SVE Heessen",
-     "SV Dorsten-Hardt",
-     null,
-     null,
-     "abgesagt"
-    ],
-    [
-     "SV SW Lembeck",
-     "Werner SC",
-     0,
-     6,
-     "gespielt"
-    ],
-    [
-     "SC Münster 08",
      "Ibbenbürener Spvg.",
-     null,
-     null,
-     "abgesagt"
+     3,
+     4,
+     "gespielt"
     ]
    ],
    "tabelle": [
@@ -1258,55 +1202,62 @@
   {
    "liga": "Bezirksliga Staffel 7",
    "url": "https://wa-mediengruppe.de/tabellen-wa/fussball/maenner-regionale_top_ligen/bezirksliga_st__7_westfalen.html",
-   "zeitraum": "29. November 2026",
+   "zeitraum": "04. December 2026 bis 05. December 2026",
    "spiele": [
     [
+     "SpVg Beckum",
+     "SC Roland 1962",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "BV Bad Sassendorf",
+     "SV Herbern",
+     null,
+     null,
+     "offen"
+    ],
+    [
      "SuS Bad Westernkotten II",
-     "TUS Freckenhorst",
+     "TuS 46/68 Uentrop",
      null,
      null,
-     "abgesagt"
+     "offen"
     ],
     [
      "Spielverein Westfalia Soest II",
-     "SG Sendenhorst",
-     4,
-     2,
-     "gespielt"
+     "TUS Freckenhorst",
+     null,
+     null,
+     "offen"
     ],
     [
      "TuS Viktoria Rietberg",
-     "RW Westönnen",
-     5,
-     2,
-     "gespielt"
+     "TuS SG Oestinghausen",
+     null,
+     null,
+     "offen"
     ],
     [
      "DJK Vorwärts Ahlen",
-     "SC Roland 1962",
-     2,
-     1,
-     "gespielt"
+     "SpVgg Oelde",
+     null,
+     null,
+     "offen"
     ],
     [
      "SV Hilbeck",
-     "BV Bad Sassendorf",
-     3,
-     3,
-     "gespielt"
+     "SG Sendenhorst",
+     null,
+     null,
+     "offen"
     ],
     [
-     "TuS SG Oestinghausen",
-     "SV Herbern",
-     3,
+     "Warendorfer SU",
+     "RW Westönnen",
      0,
-     "gespielt"
-    ],
-    [
-     "SpVg Beckum",
-     "TuS 46/68 Uentrop",
-     5,
-     1,
+     4,
      "gespielt"
     ]
    ],
@@ -1413,55 +1364,48 @@
   {
    "liga": "Kreisliga A1 Unna-Hamm",
    "url": "https://wa-mediengruppe.de/tabellen-wa/fussball/maenner-kreisligen-kreisliga_a/kreisliga_a1_unna_hamm.html",
-   "zeitraum": "27. November 2026",
+   "zeitraum": "06. December 2026",
    "spiele": [
     [
-     "SV Westfalia Rhynern II",
-     "Hammer SportClub",
-     null,
-     null,
-     "abgesagt"
-    ],
-    [
      "TuS G. Lohauserholz-Daberg II",
-     "TuS Wiescherhöfen II",
-     null,
-     null,
-     "abgesagt"
-    ],
-    [
-     "SVE Heessen II",
-     "Gurbet Spor Bergkamen",
-     null,
-     null,
-     "abgesagt"
-    ],
-    [
-     "Türk. SC Hamm",
-     "Hammer SpVg II",
-     7,
-     0,
-     "gespielt"
-    ],
-    [
-     "SC Pelkum",
      "SG Bockum-Hövel II",
      null,
      null,
-     "abgesagt"
+     "offen"
     ],
     [
-     "TSV Hamm-Heessen",
+     "SVE Heessen II",
      "TIU Rünthe",
      null,
      null,
-     "abgesagt"
+     "offen"
     ],
     [
+     "Türk. SC Hamm",
+     "TuS Wiescherhöfen II",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "TSV Hamm-Heessen",
      "Eintracht Werne",
-     "VfL Mark",
-     1,
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "SuS Rünthe 08",
+     "Hammer SpVg II",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "SV Westfalia Rhynern II",
+     "Gurbet Spor Bergkamen",
      6,
+     2,
      "gespielt"
     ]
    ],
