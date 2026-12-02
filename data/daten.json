@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-01T08:32+02:00",
+ "stand": "2026-12-02T15:38+02:00",
  "quelle": "wa-mediengruppe.de (Tabellendienst der WA Mediengruppe)",
  "markiert": [
   "Rhynern",
@@ -1076,14 +1076,14 @@
   {
    "liga": "Landesliga Staffel 4",
    "url": "https://wa-mediengruppe.de/tabellen-wa/fussball/maenner-regionale_top_ligen/landesliga_4_westfalen.html",
-   "zeitraum": "01. December 2026 bis 02. December 2026",
+   "zeitraum": "01. December 2026",
    "spiele": [
     [
      "Hammer SpVg",
      "VfL Senden",
-     null,
-     null,
-     "offen"
+     3,
+     1,
+     "gespielt"
     ],
     [
      "SuS Stadtlohn",
@@ -1107,27 +1107,27 @@
      30
     ],
     [
-     "3. SVE Heessen SVE Heessen 14 7 5 2 29 :14 15 26",
+     "3. Hammer SpVg Hammer SpVg 14 8 4 2 33 :25 8 28",
+     14,
+     8,
+     28
+    ],
+    [
+     "4. SVE Heessen SVE Heessen 14 7 5 2 29 :14 15 26",
      14,
      15,
      26
     ],
     [
-     "4. SpVg Emsdetten 05 SpVg Emsdetten 05 16 7 5 4 34 :26 8 26",
+     "5. SpVg Emsdetten 05 SpVg Emsdetten 05 16 7 5 4 34 :26 8 26",
      16,
      8,
      26
     ],
     [
-     "5. SV Burgsteinfurt SV Burgsteinfurt 15 7 4 4 33 :24 9 25",
+     "6. SV Burgsteinfurt SV Burgsteinfurt 15 7 4 4 33 :24 9 25",
      15,
      9,
-     25
-    ],
-    [
-     "6. Hammer SpVg Hammer SpVg 13 7 4 2 30 :24 6 25",
-     13,
-     6,
      25
     ],
     [
@@ -1161,9 +1161,9 @@
      15
     ],
     [
-     "12. VfL Senden VfL Senden 13 4 2 7 24 :30 -6 14",
-     13,
-     -6,
+     "12. VfL Senden VfL Senden 14 4 2 8 25 :33 -8 14",
+     14,
+     -8,
      14
     ],
     [
@@ -1381,6 +1381,13 @@
      "offen"
     ],
     [
+     "SV Westfalia Rhynern II",
+     "Gurbet Spor Bergkamen",
+     null,
+     null,
+     "offen"
+    ],
+    [
      "Türk. SC Hamm",
      "TuS Wiescherhöfen II",
      null,
@@ -1397,13 +1404,6 @@
     [
      "SuS Rünthe 08",
      "Hammer SpVg II",
-     null,
-     null,
-     "offen"
-    ],
-    [
-     "SV Westfalia Rhynern II",
-     "Gurbet Spor Bergkamen",
      6,
      2,
      "gespielt"
