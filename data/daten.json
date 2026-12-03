@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-02T15:38+02:00",
+ "stand": "2026-12-03T19:55+02:00",
  "quelle": "wa-mediengruppe.de (Tabellendienst der WA Mediengruppe)",
  "markiert": [
   "Rhynern",
@@ -580,14 +580,14 @@
      "SV Rödinghausen",
      null,
      null,
-     "offen"
+     "abgesagt"
     ],
     [
      "SV Westfalia Rhynern",
      "SG Wattenscheid 09",
      null,
      null,
-     "offen"
+     "abgesagt"
     ],
     [
      "FC Schalke 04 II",
@@ -1076,18 +1076,67 @@
   {
    "liga": "Landesliga Staffel 4",
    "url": "https://wa-mediengruppe.de/tabellen-wa/fussball/maenner-regionale_top_ligen/landesliga_4_westfalen.html",
-   "zeitraum": "01. December 2026",
+   "zeitraum": "02. December 2026",
    "spiele": [
-    [
-     "Hammer SpVg",
-     "VfL Senden",
-     3,
-     1,
-     "gespielt"
-    ],
     [
      "SuS Stadtlohn",
      "Ibbenbürener Spvg.",
+     4,
+     3,
+     "gespielt"
+    ],
+    [
+     "SV Dorsten-Hardt",
+     "SC Altenrheine",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "SV Borussia Emsdetten",
+     "TSV Raesfeld",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "SV Burgsteinfurt",
+     "Hammer SpVg",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "VfL Senden",
+     "SVE Heessen",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "SV SW Lembeck",
+     "SuS Stadtlohn",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "SV Rot-Weiß Deuten",
+     "Westfalia Gemen",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "ASK Ahlen",
+     "SC Münster 08",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "Ibbenbürener Spvg.",
+     "Werner SC",
      3,
      4,
      "gespielt"
@@ -1167,22 +1216,22 @@
      14
     ],
     [
-     "13. Werner SC Werner SC 14 3 4 7 30 :35 -5 13",
+     "13. SuS Stadtlohn SuS Stadtlohn 15 4 2 9 24 :38 -14 14",
+     15,
+     -14,
+     14
+    ],
+    [
+     "14. Werner SC Werner SC 14 3 4 7 30 :35 -5 13",
      14,
      -5,
      13
     ],
     [
-     "14. Ibbenbürener Spvg. Ibbenbürener Spvg. 13 3 4 6 22 :32 -10 13",
-     13,
-     -10,
-     13
-    ],
-    [
-     "15. SuS Stadtlohn SuS Stadtlohn 14 3 2 9 20 :35 -15 11",
+     "15. Ibbenbürener Spvg. Ibbenbürener Spvg. 14 3 4 7 25 :36 -11 13",
      14,
-     -15,
-     11
+     -11,
+     13
     ],
     [
      "16. Westfalia Gemen Westfalia Gemen 14 3 2 9 24 :43 -19 11",
