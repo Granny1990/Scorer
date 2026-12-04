@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-03T19:55+02:00",
+ "stand": "2026-12-04T11:32+02:00",
  "quelle": "wa-mediengruppe.de (Tabellendienst der WA Mediengruppe)",
  "markiert": [
   "Rhynern",
@@ -956,7 +956,7 @@
      "FC Nordkirchen",
      null,
      null,
-     "offen"
+     "abgesagt"
     ],
     [
      "SuS Bad Westernkotten",
@@ -1076,15 +1076,8 @@
   {
    "liga": "Landesliga Staffel 4",
    "url": "https://wa-mediengruppe.de/tabellen-wa/fussball/maenner-regionale_top_ligen/landesliga_4_westfalen.html",
-   "zeitraum": "02. December 2026",
+   "zeitraum": "05. December 2026 bis 06. December 2026",
    "spiele": [
-    [
-     "SuS Stadtlohn",
-     "Ibbenbürener Spvg.",
-     4,
-     3,
-     "gespielt"
-    ],
     [
      "SV Dorsten-Hardt",
      "SC Altenrheine",
