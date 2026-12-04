@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-04T11:32+02:00",
+ "stand": "2026-12-05T01:01+02:00",
  "quelle": "wa-mediengruppe.de (Tabellendienst der WA Mediengruppe)",
  "markiert": [
   "Rhynern",
@@ -11,14 +11,14 @@
   {
    "liga": "Bundesliga",
    "url": "https://wa-mediengruppe.de/tabellen-wa/fussball/maenner-regionale_top_ligen/bundesliga.html",
-   "zeitraum": "04. December 2026 bis 05. December 2026",
+   "zeitraum": "04. December 2026",
    "spiele": [
     [
      "FC Bayern München",
      "SC Paderborn",
-     null,
-     null,
-     "offen"
+     1,
+     0,
+     "gespielt"
     ],
     [
      "RB Leipzig",
@@ -79,16 +79,16 @@
    ],
    "tabelle": [
     [
-     "1. Borussia Dortmund Borussia Dortmund 11 7 3 1 18 :9 9 24",
+     "1. FC Bayern München FC Bayern München 12 7 5 0 31 :10 21 26",
+     12,
+     21,
+     26
+    ],
+    [
+     "2. Borussia Dortmund Borussia Dortmund 11 7 3 1 18 :9 9 24",
      11,
      9,
      24
-    ],
-    [
-     "2. FC Bayern München FC Bayern München 11 6 5 0 30 :10 20 23",
-     11,
-     20,
-     23
     ],
     [
      "3. SC Freiburg SC Freiburg 11 7 2 2 23 :12 11 23",
@@ -139,9 +139,9 @@
      13
     ],
     [
-     "11. SC Paderborn SC Paderborn 11 3 4 4 16 :16 0 13",
-     11,
-     0,
+     "11. SC Paderborn SC Paderborn 12 3 4 5 16 :17 -1 13",
+     12,
+     -1,
      13
     ],
     [
@@ -197,16 +197,16 @@
     [
      "Arminia Bielefeld",
      "Dynamo Dresden",
-     null,
-     null,
-     "offen"
+     0,
+     0,
+     "gespielt"
     ],
     [
      "FC Energie Cottbus",
      "VfL Osnabrück",
-     null,
-     null,
-     "offen"
+     2,
+     1,
+     "gespielt"
     ],
     [
      "1. FC Kaiserslautern",
@@ -290,16 +290,16 @@
      22
     ],
     [
-     "6. 1. FC Heidenheim 1. FC Heidenheim 13 5 4 4 23 :24 -1 19",
-     13,
-     -1,
+     "6. Arminia Bielefeld Arminia Bielefeld 14 5 4 5 19 :18 1 19",
+     14,
+     1,
      19
     ],
     [
-     "7. Arminia Bielefeld Arminia Bielefeld 13 5 3 5 19 :18 1 18",
+     "7. 1. FC Heidenheim 1. FC Heidenheim 13 5 4 4 23 :24 -1 19",
      13,
-     1,
-     18
+     -1,
+     19
     ],
     [
      "8. SV Hannover 96 SV Hannover 96 13 5 3 5 15 :19 -4 18",
@@ -314,57 +314,57 @@
      17
     ],
     [
-     "10. Eintr. Braunschweig Eintr. Braunschweig 13 4 3 6 19 :20 -1 15",
+     "10. Dynamo Dresden Dynamo Dresden 14 4 4 6 19 :23 -4 16",
+     14,
+     -4,
+     16
+    ],
+    [
+     "11. Eintr. Braunschweig Eintr. Braunschweig 13 4 3 6 19 :20 -1 15",
      13,
      -1,
      15
     ],
     [
-     "11. FC St. Pauli FC St. Pauli 13 3 6 4 16 :18 -2 15",
+     "12. FC St. Pauli FC St. Pauli 13 3 6 4 16 :18 -2 15",
      13,
      -2,
      15
     ],
     [
-     "12. Dynamo Dresden Dynamo Dresden 13 4 3 6 19 :23 -4 15",
-     13,
-     -4,
-     15
+     "13. FC Energie Cottbus FC Energie Cottbus 14 3 5 6 21 :27 -6 14",
+     14,
+     -6,
+     14
     ],
     [
-     "13. SpVgg Greuther Fürth SpVgg Greuther Fürth 13 3 4 6 14 :21 -7 13",
+     "14. SpVgg Greuther Fürth SpVgg Greuther Fürth 13 3 4 6 14 :21 -7 13",
      13,
      -7,
      13
     ],
     [
-     "14. VfL Osnabrück VfL Osnabrück 13 3 3 7 14 :19 -5 12",
-     13,
-     -5,
+     "15. VfL Osnabrück VfL Osnabrück 14 3 3 8 15 :21 -6 12",
+     14,
+     -6,
      12
     ],
     [
-     "15. SV Darmstadt 98 SV Darmstadt 98 13 3 3 7 12 :24 -12 12",
+     "16. SV Darmstadt 98 SV Darmstadt 98 13 3 3 7 12 :24 -12 12",
      13,
      -12,
      12
     ],
     [
-     "16. Karlsruher SC Karlsruher SC 13 3 3 7 15 :28 -13 12",
+     "17. Karlsruher SC Karlsruher SC 13 3 3 7 15 :28 -13 12",
      13,
      -13,
      12
     ],
     [
-     "17. KSV Holstein Kiel KSV Holstein Kiel 13 2 5 6 14 :17 -3 11",
+     "18. KSV Holstein Kiel KSV Holstein Kiel 13 2 5 6 14 :17 -3 11",
      13,
      -3,
-     11
-    ],
-    [
-     "18. FC Energie Cottbus FC Energie Cottbus 13 2 5 6 19 :26 -7 11",
-     13,
-     -7,
      11
     ]
    ],
@@ -373,14 +373,14 @@
   {
    "liga": "3. Liga",
    "url": "https://wa-mediengruppe.de/tabellen-wa/fussball/maenner-regionale_top_ligen/3__liga.html",
-   "zeitraum": "04. December 2026 bis 05. December 2026",
+   "zeitraum": "04. December 2026",
    "spiele": [
     [
      "MSV Duisburg",
      "Waldhof Mannheim",
-     null,
-     null,
-     "offen"
+     3,
+     1,
+     "gespielt"
     ],
     [
      "SC Verl von 1924",
@@ -448,15 +448,15 @@
    ],
    "tabelle": [
     [
-     "1. Viktoria Köln Viktoria Köln 15 11 2 2 46 :20 26 35",
-     15,
-     26,
-     35
+     "1. MSV Duisburg MSV Duisburg 16 12 2 2 40 :20 20 38",
+     16,
+     20,
+     38
     ],
     [
-     "2. MSV Duisburg MSV Duisburg 15 11 2 2 37 :19 18 35",
+     "2. Viktoria Köln Viktoria Köln 15 11 2 2 46 :20 26 35",
      15,
-     18,
+     26,
      35
     ],
     [
@@ -508,9 +508,9 @@
      22
     ],
     [
-     "11. Waldhof Mannheim Waldhof Mannheim 15 6 2 7 24 :24 0 20",
-     15,
-     0,
+     "11. Waldhof Mannheim Waldhof Mannheim 16 6 2 8 25 :27 -2 20",
+     16,
+     -2,
      20
     ],
     [
@@ -592,9 +592,9 @@
     [
      "FC Schalke 04 II",
      "1. FC Bocholt",
-     null,
-     null,
-     "offen"
+     2,
+     2,
+     "gespielt"
     ],
     [
      "VfL Bochum II",
@@ -689,28 +689,28 @@
      24
     ],
     [
-     "9. SV Westfalia Rhynern SV Westfalia Rhynern 18 6 5 7 28 :32 -4 23",
+     "9. 1. FC Bocholt 1. FC Bocholt 18 5 8 5 38 :40 -2 23",
+     18,
+     -2,
+     23
+    ],
+    [
+     "10. SV Westfalia Rhynern SV Westfalia Rhynern 18 6 5 7 28 :32 -4 23",
      18,
      -4,
      23
     ],
     [
-     "10. VfB 03 Hilden VfB 03 Hilden 17 6 5 6 22 :29 -7 23",
+     "11. VfB 03 Hilden VfB 03 Hilden 17 6 5 6 22 :29 -7 23",
      17,
      -7,
      23
     ],
     [
-     "11. 1. FC Bocholt 1. FC Bocholt 17 5 7 5 36 :38 -2 22",
-     17,
-     -2,
-     22
-    ],
-    [
-     "12. FC Schalke 04 II FC Schalke 04 II 18 6 2 10 31 :43 -12 20",
-     18,
+     "12. FC Schalke 04 II FC Schalke 04 II 19 6 3 10 33 :45 -12 21",
+     19,
      -12,
-     20
+     21
     ],
     [
      "13. VfL Bochum II VfL Bochum II 18 5 4 9 29 :40 -11 19",
@@ -754,14 +754,14 @@
   {
    "liga": "Oberliga Westfalen",
    "url": "https://wa-mediengruppe.de/tabellen-wa/fussball/maenner-regionale_top_ligen/oberliga_westfalen.html",
-   "zeitraum": "04. December 2026 bis 05. December 2026",
+   "zeitraum": "04. December 2026",
    "spiele": [
     [
      "ASC 09 Dortmund",
      "SC Verl II",
-     null,
-     null,
-     "offen"
+     0,
+     3,
+     "gespielt"
     ],
     [
      "SpVgg Vreden",
@@ -815,9 +815,9 @@
     [
      "DJK TuS Hordel",
      "TuS Ennepetal",
-     2,
-     0,
-     "gespielt"
+     null,
+     null,
+     "abgesagt"
     ]
    ],
    "tabelle": [
@@ -864,22 +864,22 @@
      21
     ],
     [
-     "8. SC Westfalia Kinderhaus SC Westfalia Kinderhaus 13 6 3 4 17 :17 0 21",
+     "8. SC Verl II SC Verl II 16 6 3 7 32 :27 5 21",
+     16,
+     5,
+     21
+    ],
+    [
+     "9. SC Westfalia Kinderhaus SC Westfalia Kinderhaus 13 6 3 4 17 :17 0 21",
      13,
      0,
      21
     ],
     [
-     "9. SV Lippstadt SV Lippstadt 14 6 3 5 21 :22 -1 21",
+     "10. SV Lippstadt SV Lippstadt 14 6 3 5 21 :22 -1 21",
      14,
      -1,
      21
-    ],
-    [
-     "10. ASC 09 Dortmund ASC 09 Dortmund 13 6 2 5 28 :23 5 20",
-     13,
-     5,
-     20
     ],
     [
      "11. SpVgg Erkenschwick SpVgg Erkenschwick 14 5 5 4 19 :16 3 20",
@@ -888,10 +888,10 @@
      20
     ],
     [
-     "12. SC Verl II SC Verl II 15 5 3 7 29 :27 2 18",
-     15,
+     "12. ASC 09 Dortmund ASC 09 Dortmund 14 6 2 6 28 :26 2 20",
+     14,
      2,
-     18
+     20
     ],
     [
      "13. TuS Hiltrup TuS Hiltrup 15 5 2 8 18 :29 -11 17",
@@ -935,14 +935,14 @@
   {
    "liga": "Westfalenliga Staffel 1",
    "url": "https://wa-mediengruppe.de/tabellen-wa/fussball/maenner-regionale_top_ligen/westfalenliga_1.html",
-   "zeitraum": "04. December 2026 bis 05. December 2026",
+   "zeitraum": "04. December 2026",
    "spiele": [
     [
      "SV Mesum",
      "SuS Neuenkirchen",
-     null,
-     null,
-     "offen"
+     3,
+     1,
+     "gespielt"
     ],
     [
      "SF Ostinghausen",
@@ -1011,22 +1011,22 @@
      23
     ],
     [
-     "7. VfL Theesen VfL Theesen 16 6 4 6 32 :29 3 22",
+     "7. SV Mesum SV Mesum 15 7 1 7 36 :25 11 22",
+     15,
+     11,
+     22
+    ],
+    [
+     "8. VfL Theesen VfL Theesen 16 6 4 6 32 :29 3 22",
      16,
      3,
      22
     ],
     [
-     "8. SF Ostinghausen SF Ostinghausen 15 6 3 6 38 :32 6 21",
+     "9. SF Ostinghausen SF Ostinghausen 15 6 3 6 38 :32 6 21",
      15,
      6,
      21
-    ],
-    [
-     "9. SV Mesum SV Mesum 14 6 1 7 33 :24 9 19",
-     14,
-     9,
-     19
     ],
     [
      "10. SV Rödinghausen II SV Rödinghausen II 15 6 1 8 18 :19 -1 19",
@@ -1035,9 +1035,9 @@
      19
     ],
     [
-     "11. SuS Neuenkirchen SuS Neuenkirchen 14 5 2 7 25 :28 -3 17",
-     14,
-     -3,
+     "11. SuS Neuenkirchen SuS Neuenkirchen 15 5 2 8 26 :31 -5 17",
+     15,
+     -5,
      17
     ],
     [
@@ -1244,14 +1244,14 @@
   {
    "liga": "Bezirksliga Staffel 7",
    "url": "https://wa-mediengruppe.de/tabellen-wa/fussball/maenner-regionale_top_ligen/bezirksliga_st__7_westfalen.html",
-   "zeitraum": "04. December 2026 bis 05. December 2026",
+   "zeitraum": "04. December 2026",
    "spiele": [
     [
      "SpVg Beckum",
      "SC Roland 1962",
-     null,
-     null,
-     "offen"
+     7,
+     0,
+     "gespielt"
     ],
     [
      "BV Bad Sassendorf",
@@ -1305,10 +1305,10 @@
    ],
    "tabelle": [
     [
-     "1. SpVg Beckum SpVg Beckum 15 13 1 1 50 :14 36 40",
-     15,
-     36,
-     40
+     "1. SpVg Beckum SpVg Beckum 16 14 1 1 57 :14 43 43",
+     16,
+     43,
+     43
     ],
     [
      "2. TuS Viktoria Rietberg TuS Viktoria Rietberg 14 12 2 0 52 :15 37 38",
@@ -1341,9 +1341,9 @@
      26
     ],
     [
-     "7. SC Roland 1962 SC Roland 1962 15 7 1 7 26 :32 -6 22",
-     15,
-     -6,
+     "7. SC Roland 1962 SC Roland 1962 16 7 1 8 26 :39 -13 22",
+     16,
+     -13,
      22
     ],
     [
