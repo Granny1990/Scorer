@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-08T06:50+02:00",
+ "stand": "2026-12-09T03:42+02:00",
  "quelle": "wa-mediengruppe.de (Tabellendienst der WA Mediengruppe)",
  "markiert": [
   "Rhynern",
@@ -1086,6 +1086,13 @@
      "offen"
     ],
     [
+     "SC Münster 08",
+     "SV Dorsten-Hardt",
+     null,
+     null,
+     "offen"
+    ],
+    [
      "Westfalia Gemen",
      "SV SW Lembeck",
      null,
@@ -1095,13 +1102,6 @@
     [
      "Hammer SpVg",
      "SV Borussia Emsdetten",
-     null,
-     null,
-     "offen"
-    ],
-    [
-     "SC Münster 08",
-     "SV Dorsten-Hardt",
      4,
      0,
      "gespielt"
