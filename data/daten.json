@@ -1,5 +1,5 @@
 {
- "stand": "2026-12-22T00:51+02:00",
+ "stand": "2026-12-22T23:15+02:00",
  "quelle": "wa-mediengruppe.de (Tabellendienst der WA Mediengruppe)",
  "markiert": [
   "Rhynern",
@@ -11,69 +11,69 @@
   {
    "liga": "Bundesliga",
    "url": "https://wa-mediengruppe.de/tabellen-wa/fussball/maenner-regionale_top_ligen/bundesliga.html",
-   "zeitraum": "18. December 2026",
+   "zeitraum": "08. January 2027 bis 09. January 2027",
    "spiele": [
     [
-     "FC Bayern München",
-     "SV Werder Bremen",
-     2,
-     0,
-     "gespielt"
-    ],
-    [
-     "Bayer 04 Leverkusen",
-     "Eintracht Frankfurt",
-     4,
-     1,
-     "gespielt"
-    ],
-    [
-     "FC Augsburg",
-     "SC Paderborn",
-     3,
-     2,
-     "gespielt"
-    ],
-    [
-     "1. FSV Mainz 05",
-     "1. FC Köln",
-     2,
-     2,
-     "gespielt"
-    ],
-    [
-     "SV Elversberg",
-     "Hamburger SV",
-     1,
-     1,
-     "gespielt"
-    ],
-    [
-     "RB Leipzig",
      "Borussia Dortmund",
-     2,
-     0,
-     "gespielt"
+     "1. FSV Mainz 05",
+     null,
+     null,
+     "offen"
     ],
     [
-     "SC Freiburg",
      "VfB Stuttgart",
-     2,
-     1,
-     "gespielt"
+     "FC Augsburg",
+     null,
+     null,
+     "offen"
     ],
     [
-     "1. FC Union Berlin",
      "TSG 1899 Hoffenheim",
-     1,
-     5,
-     "gespielt"
+     "SV Elversberg",
+     null,
+     null,
+     "offen"
     ],
     [
+     "Eintracht Frankfurt",
      "FC Schalke 04",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "1. FC Köln",
+     "SC Freiburg",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "SC Paderborn",
+     "RB Leipzig",
+     null,
+     null,
+     "offen"
+    ],
+    [
      "Bor. Mönchengladbach",
-     2,
+     "FC Bayern München",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "SV Werder Bremen",
+     "1. FC Union Berlin",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "Hamburger SV",
+     "Bayer 04 Leverkusen",
      1,
+     2,
      "gespielt"
     ]
    ],
@@ -192,68 +192,68 @@
   {
    "liga": "2. Bundesliga",
    "url": "https://wa-mediengruppe.de/tabellen-wa/fussball/maenner-regionale_top_ligen/2__bundesliga.html",
-   "zeitraum": "18. December 2026",
+   "zeitraum": "15. January 2027",
    "spiele": [
     [
-     "1. FC Nürnberg",
-     "VfL Osnabrück",
-     2,
-     2,
-     "gespielt"
-    ],
-    [
-     "FC Energie Cottbus",
-     "KSV Holstein Kiel",
-     1,
-     0,
-     "gespielt"
-    ],
-    [
-     "VfL Wolfsburg",
      "Arminia Bielefeld",
-     1,
-     1,
-     "gespielt"
-    ],
-    [
-     "FC St. Pauli",
-     "Hertha BSC Berlin",
-     1,
-     4,
-     "gespielt"
-    ],
-    [
-     "Karlsruher SC",
-     "Dynamo Dresden",
-     3,
-     4,
-     "gespielt"
-    ],
-    [
-     "VfL Bochum",
-     "1. FC Magdeburg",
-     2,
-     3,
-     "gespielt"
-    ],
-    [
-     "1. FC Heidenheim",
-     "Eintr. Braunschweig",
-     3,
-     2,
-     "gespielt"
-    ],
-    [
      "SV Hannover 96",
-     "1. FC Kaiserslautern",
-     3,
-     1,
-     "gespielt"
+     null,
+     null,
+     "offen"
     ],
     [
-     "SV Darmstadt 98",
      "SpVgg Greuther Fürth",
-     2,
+     "Karlsruher SC",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "KSV Holstein Kiel",
+     "VfL Bochum",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "1. FC Magdeburg",
+     "1. FC Heidenheim",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "Eintr. Braunschweig",
+     "FC St. Pauli",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "Hertha BSC Berlin",
+     "1. FC Nürnberg",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "1. FC Kaiserslautern",
+     "FC Energie Cottbus",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "Dynamo Dresden",
+     "VfL Wolfsburg",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "VfL Osnabrück",
+     "SV Darmstadt 98",
+     0,
      0,
      "gespielt"
     ]
@@ -373,75 +373,75 @@
   {
    "liga": "3. Liga",
    "url": "https://wa-mediengruppe.de/tabellen-wa/fussball/maenner-regionale_top_ligen/3__liga.html",
-   "zeitraum": "18. December 2026",
+   "zeitraum": "15. January 2027 bis 16. January 2027",
    "spiele": [
     [
-     "Viktoria Köln",
-     "Waldhof Mannheim",
-     1,
-     0,
-     "gespielt"
-    ],
-    [
-     "TSG 1899 Hoffenheim II",
-     "SV Wehen Wiesbaden",
-     1,
-     0,
-     "gespielt"
-    ],
-    [
-     "MSV Duisburg",
      "TSV Alemannia Aachen",
-     3,
-     3,
-     "gespielt"
+     "TSG 1899 Hoffenheim II",
+     null,
+     null,
+     "offen"
     ],
     [
-     "Hansa Rostock",
-     "SC Preußen Münster",
-     0,
-     1,
-     "gespielt"
-    ],
-    [
-     "SSV Jahn Regensburg",
-     "SC Fortuna Köln",
-     1,
-     3,
-     "gespielt"
-    ],
-    [
-     "Würzburger Kickers",
-     "SG Großaspach",
-     1,
-     3,
-     "gespielt"
-    ],
-    [
-     "SV Meppen",
-     "FC Ingolstadt 04",
-     0,
-     2,
-     "gespielt"
-    ],
-    [
-     "VfB Stuttgart II",
-     "1. FC Saarbrücken",
-     0,
-     2,
-     "gespielt"
-    ],
-    [
-     "SC Verl von 1924",
-     "TSV Havelse",
-     4,
-     3,
-     "gespielt"
-    ],
-    [
-     "Fortuna Düsseldorf",
      "Rot-Weiss Essen",
-     2,
+     "VfB Stuttgart II",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "Waldhof Mannheim",
+     "SV Meppen",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "FC Ingolstadt 04",
+     "Hansa Rostock",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "1. FC Saarbrücken",
+     "SC Verl von 1924",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "SC Preußen Münster",
+     "Würzburger Kickers",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "SC Fortuna Köln",
+     "MSV Duisburg",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "SG Großaspach",
+     "SSV Jahn Regensburg",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "TSV Havelse",
+     "Fortuna Düsseldorf",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "SV Wehen Wiesbaden",
+     "Viktoria Köln",
+     0,
      1,
      "gespielt"
     ]
