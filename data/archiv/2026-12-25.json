@@ -1,0 +1,1359 @@
+{
+ "stand": "2026-12-25T23:09+02:00",
+ "quelle": "wa-mediengruppe.de (Tabellendienst der WA Mediengruppe)",
+ "markiert": [
+  "Rhynern",
+  "Hilbeck",
+  "Hammer SpVg",
+  "Rot Weiss Ahlen"
+ ],
+ "ligen": [
+  {
+   "liga": "Bundesliga",
+   "url": "https://wa-mediengruppe.de/tabellen-wa/fussball/maenner-regionale_top_ligen/bundesliga.html",
+   "zeitraum": "08. January 2027 bis 09. January 2027",
+   "spiele": [
+    [
+     "Borussia Dortmund",
+     "1. FSV Mainz 05",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "VfB Stuttgart",
+     "FC Augsburg",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "TSG 1899 Hoffenheim",
+     "SV Elversberg",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "Eintracht Frankfurt",
+     "FC Schalke 04",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "1. FC Köln",
+     "SC Freiburg",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "SC Paderborn",
+     "RB Leipzig",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "Bor. Mönchengladbach",
+     "FC Bayern München",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "SV Werder Bremen",
+     "1. FC Union Berlin",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "Hamburger SV",
+     "Bayer 04 Leverkusen",
+     1,
+     2,
+     "gespielt"
+    ]
+   ],
+   "tabelle": [
+    [
+     "1. Bayer 04 Leverkusen Bayer 04 Leverkusen 14 10 1 3 36 :20 16 31",
+     14,
+     16,
+     31
+    ],
+    [
+     "2. SC Freiburg SC Freiburg 14 9 3 2 30 :15 15 30",
+     14,
+     15,
+     30
+    ],
+    [
+     "3. Borussia Dortmund Borussia Dortmund 14 9 3 2 23 :13 10 30",
+     14,
+     10,
+     30
+    ],
+    [
+     "4. FC Bayern München FC Bayern München 14 8 5 1 34 :13 21 29",
+     14,
+     21,
+     29
+    ],
+    [
+     "5. RB Leipzig RB Leipzig 14 8 1 5 38 :23 15 25",
+     14,
+     15,
+     25
+    ],
+    [
+     "6. FC Augsburg FC Augsburg 14 6 3 5 34 :27 7 21",
+     14,
+     7,
+     21
+    ],
+    [
+     "7. SV Elversberg SV Elversberg 14 6 2 6 27 :28 -1 20",
+     14,
+     -1,
+     20
+    ],
+    [
+     "8. Eintracht Frankfurt Eintracht Frankfurt 14 5 5 4 23 :29 -6 20",
+     14,
+     -6,
+     20
+    ],
+    [
+     "9. SV Werder Bremen SV Werder Bremen 14 5 4 5 25 :25 0 19",
+     14,
+     0,
+     19
+    ],
+    [
+     "9. TSG 1899 Hoffenheim TSG 1899 Hoffenheim 14 6 1 7 25 :25 0 19",
+     14,
+     0,
+     19
+    ],
+    [
+     "11. 1. FC Köln 1. FC Köln 14 4 5 5 22 :20 2 17",
+     14,
+     2,
+     17
+    ],
+    [
+     "12. 1. FSV Mainz 05 1. FSV Mainz 05 14 5 2 7 27 :30 -3 17",
+     14,
+     -3,
+     17
+    ],
+    [
+     "13. VfB Stuttgart VfB Stuttgart 14 5 2 7 22 :25 -3 17",
+     14,
+     -3,
+     17
+    ],
+    [
+     "14. Hamburger SV Hamburger SV 14 5 2 7 14 :29 -15 17",
+     14,
+     -15,
+     17
+    ],
+    [
+     "15. SC Paderborn SC Paderborn 14 3 4 7 19 :24 -5 13",
+     14,
+     -5,
+     13
+    ],
+    [
+     "16. FC Schalke 04 FC Schalke 04 14 3 4 7 11 :22 -11 13",
+     14,
+     -11,
+     13
+    ],
+    [
+     "17. 1. FC Union Berlin 1. FC Union Berlin 14 1 4 9 12 :37 -25 7",
+     14,
+     -25,
+     7
+    ],
+    [
+     "18. Bor. Mönchengladbach Bor. Mönchengladbach 14 1 3 10 19 :36 -17 6",
+     14,
+     -17,
+     6
+    ]
+   ],
+   "fehler": null
+  },
+  {
+   "liga": "2. Bundesliga",
+   "url": "https://wa-mediengruppe.de/tabellen-wa/fussball/maenner-regionale_top_ligen/2__bundesliga.html",
+   "zeitraum": "15. January 2027",
+   "spiele": [
+    [
+     "Arminia Bielefeld",
+     "SV Hannover 96",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "SpVgg Greuther Fürth",
+     "Karlsruher SC",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "KSV Holstein Kiel",
+     "VfL Bochum",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "1. FC Magdeburg",
+     "1. FC Heidenheim",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "Eintr. Braunschweig",
+     "FC St. Pauli",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "Hertha BSC Berlin",
+     "1. FC Nürnberg",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "1. FC Kaiserslautern",
+     "FC Energie Cottbus",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "Dynamo Dresden",
+     "VfL Wolfsburg",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "VfL Osnabrück",
+     "SV Darmstadt 98",
+     0,
+     0,
+     "gespielt"
+    ]
+   ],
+   "tabelle": [
+    [
+     "1. Hertha BSC Berlin Hertha BSC Berlin 16 13 3 0 41 :14 27 42",
+     16,
+     27,
+     42
+    ],
+    [
+     "2. 1. FC Magdeburg 1. FC Magdeburg 16 10 3 3 36 :19 17 33",
+     16,
+     17,
+     33
+    ],
+    [
+     "3. VfL Wolfsburg VfL Wolfsburg 16 7 6 3 33 :21 12 27",
+     16,
+     12,
+     27
+    ],
+    [
+     "4. 1. FC Nürnberg 1. FC Nürnberg 16 7 5 4 32 :24 8 26",
+     16,
+     8,
+     26
+    ],
+    [
+     "5. 1. FC Kaiserslautern 1. FC Kaiserslautern 16 7 5 4 18 :19 -1 26",
+     16,
+     -1,
+     26
+    ],
+    [
+     "6. VfL Bochum VfL Bochum 16 7 2 7 22 :21 1 23",
+     16,
+     1,
+     23
+    ],
+    [
+     "7. Dynamo Dresden Dynamo Dresden 16 6 4 6 26 :26 0 22",
+     16,
+     0,
+     22
+    ],
+    [
+     "8. 1. FC Heidenheim 1. FC Heidenheim 16 6 4 6 29 :32 -3 22",
+     16,
+     -3,
+     22
+    ],
+    [
+     "9. SV Hannover 96 SV Hannover 96 16 6 4 6 21 :27 -6 22",
+     16,
+     -6,
+     22
+    ],
+    [
+     "10. Arminia Bielefeld Arminia Bielefeld 16 5 6 5 22 :21 1 21",
+     16,
+     1,
+     21
+    ],
+    [
+     "11. FC St. Pauli FC St. Pauli 16 4 7 5 19 :23 -4 19",
+     16,
+     -4,
+     19
+    ],
+    [
+     "12. SV Darmstadt 98 SV Darmstadt 98 16 5 4 7 16 :25 -9 19",
+     16,
+     -9,
+     19
+    ],
+    [
+     "13. Eintr. Braunschweig Eintr. Braunschweig 16 5 3 8 25 :26 -1 18",
+     16,
+     -1,
+     18
+    ],
+    [
+     "14. KSV Holstein Kiel KSV Holstein Kiel 16 4 5 7 19 :18 1 17",
+     16,
+     1,
+     17
+    ],
+    [
+     "15. FC Energie Cottbus FC Energie Cottbus 16 4 5 7 22 :30 -8 17",
+     16,
+     -8,
+     17
+    ],
+    [
+     "16. VfL Osnabrück VfL Osnabrück 16 3 5 8 17 :23 -6 14",
+     16,
+     -6,
+     14
+    ],
+    [
+     "17. SpVgg Greuther Fürth SpVgg Greuther Fürth 16 3 4 9 16 :28 -12 13",
+     16,
+     -12,
+     13
+    ],
+    [
+     "18. Karlsruher SC Karlsruher SC 16 3 3 10 20 :37 -17 12",
+     16,
+     -17,
+     12
+    ]
+   ],
+   "fehler": null
+  },
+  {
+   "liga": "3. Liga",
+   "url": "https://wa-mediengruppe.de/tabellen-wa/fussball/maenner-regionale_top_ligen/3__liga.html",
+   "zeitraum": "15. January 2027 bis 16. January 2027",
+   "spiele": [
+    [
+     "TSV Alemannia Aachen",
+     "TSG 1899 Hoffenheim II",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "Rot-Weiss Essen",
+     "VfB Stuttgart II",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "Waldhof Mannheim",
+     "SV Meppen",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "FC Ingolstadt 04",
+     "Hansa Rostock",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "1. FC Saarbrücken",
+     "SC Verl von 1924",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "SC Preußen Münster",
+     "Würzburger Kickers",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "SC Fortuna Köln",
+     "MSV Duisburg",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "SG Großaspach",
+     "SSV Jahn Regensburg",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "TSV Havelse",
+     "Fortuna Düsseldorf",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "SV Wehen Wiesbaden",
+     "Viktoria Köln",
+     0,
+     1,
+     "gespielt"
+    ]
+   ],
+   "tabelle": [
+    [
+     "1. Viktoria Köln Viktoria Köln 18 14 2 2 52 :21 31 44",
+     18,
+     31,
+     44
+    ],
+    [
+     "2. MSV Duisburg MSV Duisburg 18 12 3 3 44 :25 19 39",
+     18,
+     19,
+     39
+    ],
+    [
+     "3. Rot-Weiss Essen Rot-Weiss Essen 18 12 3 3 30 :16 14 39",
+     18,
+     14,
+     39
+    ],
+    [
+     "4. TSV Alemannia Aachen TSV Alemannia Aachen 18 10 3 5 32 :23 9 33",
+     18,
+     9,
+     33
+    ],
+    [
+     "5. 1. FC Saarbrücken 1. FC Saarbrücken 18 9 2 7 39 :31 8 29",
+     18,
+     8,
+     29
+    ],
+    [
+     "6. TSG 1899 Hoffenheim II TSG 1899 Hoffenheim II 18 9 1 8 29 :24 5 28",
+     18,
+     5,
+     28
+    ],
+    [
+     "7. FC Ingolstadt 04 FC Ingolstadt 04 18 8 4 6 25 :27 -2 28",
+     18,
+     -2,
+     28
+    ],
+    [
+     "8. SV Wehen Wiesbaden SV Wehen Wiesbaden 18 7 5 6 31 :22 9 26",
+     18,
+     9,
+     26
+    ],
+    [
+     "9. Hansa Rostock Hansa Rostock 18 7 5 6 27 :27 0 26",
+     18,
+     0,
+     26
+    ],
+    [
+     "10. Waldhof Mannheim Waldhof Mannheim 18 7 2 9 26 :28 -2 23",
+     18,
+     -2,
+     23
+    ],
+    [
+     "11. Fortuna Düsseldorf Fortuna Düsseldorf 18 6 5 7 21 :23 -2 23",
+     18,
+     -2,
+     23
+    ],
+    [
+     "12. SC Preußen Münster SC Preußen Münster 18 6 5 7 25 :31 -6 23",
+     18,
+     -6,
+     23
+    ],
+    [
+     "13. VfB Stuttgart II VfB Stuttgart II 18 6 4 8 29 :33 -4 22",
+     18,
+     -4,
+     22
+    ],
+    [
+     "14. SC Verl von 1924 SC Verl von 1924 18 5 5 8 24 :35 -11 20",
+     18,
+     -11,
+     20
+    ],
+    [
+     "15. SV Meppen SV Meppen 18 5 4 9 21 :26 -5 19",
+     18,
+     -5,
+     19
+    ],
+    [
+     "16. SSV Jahn Regensburg SSV Jahn Regensburg 18 4 6 8 28 :30 -2 18",
+     18,
+     -2,
+     18
+    ],
+    [
+     "17. SG Großaspach SG Großaspach 18 5 3 10 22 :36 -14 18",
+     18,
+     -14,
+     18
+    ],
+    [
+     "18. Würzburger Kickers Würzburger Kickers 18 5 2 11 24 :39 -15 17",
+     18,
+     -15,
+     17
+    ],
+    [
+     "19. SC Fortuna Köln SC Fortuna Köln 18 4 4 10 17 :26 -9 16",
+     18,
+     -9,
+     16
+    ],
+    [
+     "20. TSV Havelse TSV Havelse 18 3 4 11 23 :46 -23 13",
+     18,
+     -23,
+     13
+    ]
+   ],
+   "fehler": null
+  },
+  {
+   "liga": "Regionalliga West",
+   "url": "https://wa-mediengruppe.de/tabellen-wa/fussball/maenner-regionale_top_ligen/regionalliga_west.html",
+   "zeitraum": "05. February 2027 bis 06. February 2027",
+   "spiele": [
+    [
+     "Rot-Weiß Oberhausen",
+     "VfL Bochum II",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "Bor. Mönchengladbach II",
+     "Bonner SC",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "1. FC Bocholt",
+     "VfB 03 Hilden",
+     2,
+     2,
+     "gespielt"
+    ]
+   ],
+   "tabelle": [
+    [
+     "1. Rot-Weiß Oberhausen Rot-Weiß Oberhausen 19 15 2 2 42 :15 27 47",
+     19,
+     27,
+     47
+    ],
+    [
+     "2. Bor. Dortmund II Bor. Dortmund II 20 14 5 1 40 :18 22 47",
+     20,
+     22,
+     47
+    ],
+    [
+     "3. Sportfreunde Siegen Sportfreunde Siegen 20 12 5 3 48 :25 23 41",
+     20,
+     23,
+     41
+    ],
+    [
+     "4. Bor. Mönchengladbach II Bor. Mönchengladbach II 18 11 2 5 42 :19 23 35",
+     18,
+     23,
+     35
+    ],
+    [
+     "5. FC Gütersloh FC Gütersloh 18 10 2 6 33 :26 7 32",
+     18,
+     7,
+     32
+    ],
+    [
+     "6. SC Paderborn II SC Paderborn II 20 8 6 6 38 :32 6 30",
+     20,
+     6,
+     30
+    ],
+    [
+     "7. Bonner SC Bonner SC 18 7 6 5 34 :30 4 27",
+     18,
+     4,
+     27
+    ],
+    [
+     "8. 1. FC Köln II 1. FC Köln II 18 6 6 6 34 :33 1 24",
+     18,
+     1,
+     24
+    ],
+    [
+     "9. VfB 03 Hilden VfB 03 Hilden 19 6 6 7 25 :34 -9 24",
+     19,
+     -9,
+     24
+    ],
+    [
+     "10. 1. FC Bocholt 1. FC Bocholt 19 5 8 6 38 :41 -3 23",
+     19,
+     -3,
+     23
+    ],
+    [
+     "11. SV Westfalia Rhynern SV Westfalia Rhynern 18 6 5 7 28 :32 -4 23",
+     18,
+     -4,
+     23
+    ],
+    [
+     "12. VfL Bochum II VfL Bochum II 19 6 4 9 32 :41 -9 22",
+     19,
+     -9,
+     22
+    ],
+    [
+     "13. FC Schalke 04 II FC Schalke 04 II 20 6 3 11 34 :47 -13 21",
+     20,
+     -13,
+     21
+    ],
+    [
+     "14. SV Bergisch Gladbach 09 SV Bergisch Gladbach 09 19 6 2 11 28 :42 -14 20",
+     19,
+     -14,
+     20
+    ],
+    [
+     "15. SV Rödinghausen SV Rödinghausen 18 4 5 9 29 :36 -7 17",
+     18,
+     -7,
+     17
+    ],
+    [
+     "16. SG Wattenscheid 09 SG Wattenscheid 09 18 3 6 9 24 :34 -10 15",
+     18,
+     -10,
+     15
+    ],
+    [
+     "17. SC Wiedenbrück SC Wiedenbrück 18 3 3 12 25 :43 -18 12",
+     18,
+     -18,
+     12
+    ],
+    [
+     "18. VfL Sportfreunde Lotte VfL Sportfreunde Lotte 19 1 4 14 10 :36 -26 7",
+     19,
+     -26,
+     7
+    ]
+   ],
+   "fehler": null
+  },
+  {
+   "liga": "Oberliga Westfalen",
+   "url": "https://wa-mediengruppe.de/tabellen-wa/fussball/maenner-regionale_top_ligen/oberliga_westfalen.html",
+   "zeitraum": "06. February 2027",
+   "spiele": [
+    [
+     "TuS Ennepetal",
+     "SV Lippstadt",
+     2,
+     0,
+     "gespielt"
+    ]
+   ],
+   "tabelle": [
+    [
+     "1. 1. FC Gievenbeck 1. FC Gievenbeck 17 12 3 2 43 :19 24 39",
+     17,
+     24,
+     39
+    ],
+    [
+     "2. SC RW Maaslingen SC RW Maaslingen 16 10 1 5 32 :19 13 31",
+     16,
+     13,
+     31
+    ],
+    [
+     "3. SpVgg Vreden SpVgg Vreden 16 9 4 3 38 :29 9 31",
+     16,
+     9,
+     31
+    ],
+    [
+     "4. DSC Arminia Bielefeld II DSC Arminia Bielefeld II 16 9 3 4 36 :25 11 30",
+     16,
+     11,
+     30
+    ],
+    [
+     "5. SC Westfalia Kinderhaus SC Westfalia Kinderhaus 15 8 3 4 25 :19 6 27",
+     15,
+     6,
+     27
+    ],
+    [
+     "6. TSG Sprockhövel TSG Sprockhövel 16 7 4 5 33 :23 10 25",
+     16,
+     10,
+     25
+    ],
+    [
+     "7. SC Preußen Münster II SC Preußen Münster II 17 7 4 6 28 :26 2 25",
+     17,
+     2,
+     25
+    ],
+    [
+     "8. FC Eintracht Rheine FC Eintracht Rheine 16 7 3 6 31 :30 1 24",
+     16,
+     1,
+     24
+    ],
+    [
+     "9. ASC 09 Dortmund ASC 09 Dortmund 15 7 2 6 33 :28 5 23",
+     15,
+     5,
+     23
+    ],
+    [
+     "10. SpVgg Erkenschwick SpVgg Erkenschwick 15 6 5 4 21 :17 4 23",
+     15,
+     4,
+     23
+    ],
+    [
+     "11. SV Lippstadt SV Lippstadt 15 6 4 5 21 :22 -1 22",
+     15,
+     -1,
+     22
+    ],
+    [
+     "12. SC Verl II SC Verl II 17 6 3 8 32 :29 3 21",
+     17,
+     3,
+     21
+    ],
+    [
+     "13. SpVgg Horsthausen SpVgg Horsthausen 17 6 1 10 33 :47 -14 19",
+     17,
+     -14,
+     19
+    ],
+    [
+     "14. TuS Ennepetal TuS Ennepetal 15 4 5 6 18 :29 -11 17",
+     15,
+     -11,
+     17
+    ],
+    [
+     "15. TuS Hiltrup TuS Hiltrup 17 5 2 10 20 :38 -18 17",
+     17,
+     -18,
+     17
+    ],
+    [
+     "16. DJK TuS Hordel DJK TuS Hordel 15 2 7 6 19 :28 -9 13",
+     15,
+     -9,
+     13
+    ],
+    [
+     "17. Victoria Clarholz Victoria Clarholz 16 2 4 10 28 :38 -10 10",
+     16,
+     -10,
+     10
+    ],
+    [
+     "18. SV Schermbeck 1912 SV Schermbeck 1912 17 1 2 14 18 :43 -25 5",
+     17,
+     -25,
+     5
+    ]
+   ],
+   "fehler": null
+  },
+  {
+   "liga": "Westfalenliga Staffel 1",
+   "url": "https://wa-mediengruppe.de/tabellen-wa/fussball/maenner-regionale_top_ligen/westfalenliga_1.html",
+   "zeitraum": "07. February 2027",
+   "spiele": [
+    [
+     "Lüner SV",
+     "FC Nordkirchen",
+     2,
+     4,
+     "gespielt"
+    ]
+   ],
+   "tabelle": [
+    [
+     "1. SC Peckeloh SC Peckeloh 16 12 4 0 43 :10 33 40",
+     16,
+     33,
+     40
+    ],
+    [
+     "2. Grün-Weiß Nottuln Grün-Weiß Nottuln 15 11 0 4 28 :23 5 33",
+     15,
+     5,
+     33
+    ],
+    [
+     "3. FSC Rheda FSC Rheda 15 10 1 4 33 :20 13 31",
+     15,
+     13,
+     31
+    ],
+    [
+     "4. Rot Weiss Ahlen Rot Weiss Ahlen 16 9 3 4 40 :22 18 30",
+     16,
+     18,
+     30
+    ],
+    [
+     "5. SV Eintracht Ahaus SV Eintracht Ahaus 15 9 2 4 31 :25 6 29",
+     15,
+     6,
+     29
+    ],
+    [
+     "6. Lüner SV Lüner SV 14 7 2 5 36 :32 4 23",
+     14,
+     4,
+     23
+    ],
+    [
+     "7. SV Mesum SV Mesum 15 7 1 7 36 :25 11 22",
+     15,
+     11,
+     22
+    ],
+    [
+     "8. VfL Theesen VfL Theesen 16 6 4 6 32 :29 3 22",
+     16,
+     3,
+     22
+    ],
+    [
+     "9. SF Ostinghausen SF Ostinghausen 16 6 3 7 40 :35 5 21",
+     16,
+     5,
+     21
+    ],
+    [
+     "10. SV Rödinghausen II SV Rödinghausen II 15 6 1 8 18 :19 -1 19",
+     15,
+     -1,
+     19
+    ],
+    [
+     "11. SuS Neuenkirchen SuS Neuenkirchen 15 5 2 8 26 :31 -5 17",
+     15,
+     -5,
+     17
+    ],
+    [
+     "12. FC RW Kirchlengern FC RW Kirchlengern 15 5 2 8 27 :39 -12 17",
+     15,
+     -12,
+     17
+    ],
+    [
+     "13. SC Herford SC Herford 16 4 3 9 27 :35 -8 15",
+     16,
+     -8,
+     15
+    ],
+    [
+     "14. FC Nordkirchen FC Nordkirchen 14 3 4 7 14 :24 -10 13",
+     14,
+     -10,
+     13
+    ],
+    [
+     "15. SuS Bad Westernkotten SuS Bad Westernkotten 15 3 3 9 13 :34 -21 12",
+     15,
+     -21,
+     12
+    ],
+    [
+     "16. FC Kaunitz FC Kaunitz 16 1 1 14 14 :55 -41 4",
+     16,
+     -41,
+     4
+    ]
+   ],
+   "fehler": null
+  },
+  {
+   "liga": "Landesliga Staffel 4",
+   "url": "https://wa-mediengruppe.de/tabellen-wa/fussball/maenner-regionale_top_ligen/landesliga_4_westfalen.html",
+   "zeitraum": "06. February 2027",
+   "spiele": [
+    [
+     "SC Altenrheine",
+     "ASK Ahlen",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "SVE Heessen",
+     "SV Dorsten-Hardt",
+     4,
+     0,
+     "gespielt"
+    ]
+   ],
+   "tabelle": [
+    [
+     "1. SV Rot-Weiß Deuten SV Rot-Weiß Deuten 16 12 3 1 42 :16 26 39",
+     16,
+     26,
+     39
+    ],
+    [
+     "2. Hammer SpVg Hammer SpVg 16 10 4 2 40 :28 12 34",
+     16,
+     12,
+     34
+    ],
+    [
+     "3. SV Dorsten-Hardt SV Dorsten-Hardt 15 10 1 4 41 :24 17 31",
+     15,
+     17,
+     31
+    ],
+    [
+     "4. SVE Heessen SVE Heessen 15 7 5 3 32 :19 13 26",
+     15,
+     13,
+     26
+    ],
+    [
+     "5. SpVg Emsdetten 05 SpVg Emsdetten 05 16 7 5 4 34 :26 8 26",
+     16,
+     8,
+     26
+    ],
+    [
+     "6. ASK Ahlen ASK Ahlen 15 7 4 4 39 :24 15 25",
+     15,
+     15,
+     25
+    ],
+    [
+     "7. SV Burgsteinfurt SV Burgsteinfurt 16 7 4 5 34 :27 7 25",
+     16,
+     7,
+     25
+    ],
+    [
+     "8. SC Altenrheine SC Altenrheine 15 6 4 5 33 :29 4 22",
+     15,
+     4,
+     22
+    ],
+    [
+     "9. TSV Raesfeld TSV Raesfeld 16 6 4 6 28 :35 -7 22",
+     16,
+     -7,
+     22
+    ],
+    [
+     "10. SV Borussia Emsdetten SV Borussia Emsdetten 16 6 3 7 32 :29 3 21",
+     16,
+     3,
+     21
+    ],
+    [
+     "11. VfL Senden VfL Senden 16 5 2 9 31 :42 -11 17",
+     16,
+     -11,
+     17
+    ],
+    [
+     "12. SC Münster 08 SC Münster 08 15 4 4 7 23 :31 -8 16",
+     15,
+     -8,
+     16
+    ],
+    [
+     "13. Ibbenbürener Spvg. Ibbenbürener Spvg. 15 4 4 7 28 :37 -9 16",
+     15,
+     -9,
+     16
+    ],
+    [
+     "14. Westfalia Gemen Westfalia Gemen 16 4 3 9 28 :46 -18 15",
+     16,
+     -18,
+     15
+    ],
+    [
+     "15. SuS Stadtlohn SuS Stadtlohn 16 4 2 10 25 :40 -15 14",
+     16,
+     -15,
+     14
+    ],
+    [
+     "16. Werner SC Werner SC 16 3 4 9 32 :40 -8 13",
+     16,
+     -8,
+     13
+    ],
+    [
+     "17. SV SW Lembeck SV SW Lembeck 16 2 2 12 14 :43 -29 8",
+     16,
+     -29,
+     8
+    ]
+   ],
+   "fehler": null
+  },
+  {
+   "liga": "Bezirksliga Staffel 7",
+   "url": "https://wa-mediengruppe.de/tabellen-wa/fussball/maenner-regionale_top_ligen/bezirksliga_st__7_westfalen.html",
+   "zeitraum": "21. February 2027",
+   "spiele": [
+    [
+     "TUS Freckenhorst",
+     "SV Hilbeck",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "SC Roland 1962",
+     "SuS Bad Westernkotten II",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "RW Westönnen",
+     "DJK Vorwärts Ahlen",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "SV Herbern",
+     "TuS Viktoria Rietberg",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "SG Sendenhorst",
+     "BV Bad Sassendorf",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "TuS 46/68 Uentrop",
+     "Spielverein Westfalia Soest II",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "SpVgg Oelde",
+     "SpVg Beckum",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "TuS SG Oestinghausen",
+     "Warendorfer SU",
+     0,
+     4,
+     "gespielt"
+    ]
+   ],
+   "tabelle": [
+    [
+     "1. SpVg Beckum SpVg Beckum 16 14 1 1 57 :14 43 43",
+     16,
+     43,
+     43
+    ],
+    [
+     "2. TuS Viktoria Rietberg TuS Viktoria Rietberg 15 13 2 0 54 :16 38 41",
+     15,
+     38,
+     41
+    ],
+    [
+     "3. TUS Freckenhorst TUS Freckenhorst 16 12 1 3 46 :15 31 37",
+     16,
+     31,
+     37
+    ],
+    [
+     "4. RW Westönnen RW Westönnen 16 10 3 3 42 :25 17 33",
+     16,
+     17,
+     33
+    ],
+    [
+     "5. TuS SG Oestinghausen TuS SG Oestinghausen 15 10 0 5 45 :24 21 30",
+     15,
+     21,
+     30
+    ],
+    [
+     "6. SpVgg Oelde SpVgg Oelde 16 9 2 5 45 :28 17 29",
+     16,
+     17,
+     29
+    ],
+    [
+     "7. SC Roland 1962 SC Roland 1962 16 7 1 8 26 :39 -13 22",
+     16,
+     -13,
+     22
+    ],
+    [
+     "8. Warendorfer SU Warendorfer SU 16 6 3 7 29 :34 -5 21",
+     16,
+     -5,
+     21
+    ],
+    [
+     "9. DJK Vorwärts Ahlen DJK Vorwärts Ahlen 16 5 4 7 29 :33 -4 19",
+     16,
+     -4,
+     19
+    ],
+    [
+     "10. SG Sendenhorst SG Sendenhorst 15 6 1 8 27 :38 -11 19",
+     15,
+     -11,
+     19
+    ],
+    [
+     "11. SV Herbern SV Herbern 16 5 2 9 26 :36 -10 17",
+     16,
+     -10,
+     17
+    ],
+    [
+     "12. BV Bad Sassendorf BV Bad Sassendorf 16 4 2 10 26 :52 -26 14",
+     16,
+     -26,
+     14
+    ],
+    [
+     "13. SuS Bad Westernkotten II SuS Bad Westernkotten II 15 3 1 11 17 :40 -23 10",
+     15,
+     -23,
+     10
+    ],
+    [
+     "14. SV Hilbeck SV Hilbeck 15 2 3 10 20 :40 -20 9",
+     15,
+     -20,
+     9
+    ],
+    [
+     "15. Spielverein Westfalia Soest II Spielverein Westfalia Soest II 16 2 3 11 18 :45 -27 9",
+     16,
+     -27,
+     9
+    ],
+    [
+     "16. TuS 46/68 Uentrop TuS 46/68 Uentrop 15 2 1 12 23 :51 -28 7",
+     15,
+     -28,
+     7
+    ]
+   ],
+   "fehler": null
+  },
+  {
+   "liga": "Kreisliga A1 Unna-Hamm",
+   "url": "https://wa-mediengruppe.de/tabellen-wa/fussball/maenner-kreisligen-kreisliga_a/kreisliga_a1_unna_hamm.html",
+   "zeitraum": "07. February 2027",
+   "spiele": [
+    [
+     "SC Pelkum",
+     "SG Bockum-Hövel II",
+     null,
+     null,
+     "offen"
+    ],
+    [
+     "SV Westfalia Rhynern II",
+     "Hammer SportClub",
+     6,
+     2,
+     "gespielt"
+    ]
+   ],
+   "tabelle": [
+    [
+     "1. SV Westfalia Rhynern II SV Westfalia Rhynern II 14 11 2 1 82 :15 67 35",
+     14,
+     67,
+     35
+    ],
+    [
+     "2. Türk. SC Hamm Türk. SC Hamm 15 11 2 2 58 :26 32 35",
+     15,
+     32,
+     35
+    ],
+    [
+     "3. Hammer SportClub Hammer SportClub 13 10 1 2 50 :21 29 31",
+     13,
+     29,
+     31
+    ],
+    [
+     "4. Eintracht Werne Eintracht Werne 15 9 2 4 65 :37 28 29",
+     15,
+     28,
+     29
+    ],
+    [
+     "5. VfL Mark VfL Mark 14 9 2 3 45 :21 24 29",
+     14,
+     24,
+     29
+    ],
+    [
+     "6. SVE Heessen II SVE Heessen II 14 6 5 3 39 :25 14 23",
+     14,
+     14,
+     23
+    ],
+    [
+     "7. Gurbet Spor Bergkamen Gurbet Spor Bergkamen 14 6 2 6 45 :43 2 20",
+     14,
+     2,
+     20
+    ],
+    [
+     "8. TuS G. Lohauserholz-Daberg II TuS G. Lohauserholz-Daberg II 14 6 2 6 38 :36 2 20",
+     14,
+     2,
+     20
+    ],
+    [
+     "9. TIU Rünthe TIU Rünthe 14 4 5 5 36 :44 -8 17",
+     14,
+     -8,
+     17
+    ],
+    [
+     "10. SuS Rünthe 08 SuS Rünthe 08 15 5 1 9 39 :51 -12 16",
+     15,
+     -12,
+     16
+    ],
+    [
+     "11. TuS Wiescherhöfen II TuS Wiescherhöfen II 14 5 1 8 29 :47 -18 16",
+     14,
+     -18,
+     16
+    ],
+    [
+     "12. SC Pelkum SC Pelkum 13 4 1 8 23 :52 -29 13",
+     13,
+     -29,
+     13
+    ],
+    [
+     "13. SG Bockum-Hövel II SG Bockum-Hövel II 14 3 3 8 32 :38 -6 12",
+     14,
+     -6,
+     12
+    ],
+    [
+     "14. TSV Hamm-Heessen TSV Hamm-Heessen 14 1 1 12 18 :94 -76 4",
+     14,
+     -76,
+     4
+    ],
+    [
+     "15. Hammer SpVg II Hammer SpVg II 15 0 2 13 17 :66 -49 2",
+     15,
+     -49,
+     2
+    ],
+    [
+     "16. Südener SV Hamm (z.g.) Südener SV Hamm 0 0 0 0 0 :0 0 0",
+     0,
+     0,
+     0
+    ]
+   ],
+   "fehler": null
+  }
+ ]
+}
